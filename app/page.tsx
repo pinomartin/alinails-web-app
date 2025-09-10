@@ -14,7 +14,7 @@ import MobileMenu from "@/components/mobile-menu";
 import BookingForm from "@/components/booking-form";
 import { useTranslation } from "@/hooks/use-translation";
 import LOGO from "@/public/logo.jpg";
-import HERO from "@/public/img/hero/hero.jpg";
+import HERO from "@/public/img/hero/hero1.png";
 import NAIL2 from "@/public/img/nails/02.jpg";
 import NAIL3 from "@/public/img/nails/03.jpg";
 import NAIL4 from "@/public/img/nails/04.jpg";
@@ -23,7 +23,11 @@ import NAIL6 from "@/public/img/nails/06.jpg";
 import NAIL7 from "@/public/img/nails/07.jpg";
 import NAIL8 from "@/public/img/nails/08.jpg";
 import NAIL9 from "@/public/img/nails/09.jpg";
-import PROFILE from "@/public/img/about/perfil.jpeg";
+import PROFILE from "@/public/img/about/perfil1.png";
+import CEJAS1 from "@/public/img/cejas/AyD2.png";
+import CEJAS2 from "@/public/img/cejas/AyD3.png";
+import LABIOS from "@/public/img/labios/AyDlabios.png";
+import LAMINADO from "@/public/img/laminado/laminado.png";
 
 export default function Home() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -83,7 +87,7 @@ export default function Home() {
                 />
               </div>
               <h1 className="text-xl font-bold text-pink-400 sm:text-2xl">
-                Ali Nails
+                Ali Nails & Beauty
               </h1>
             </div>
             <nav
@@ -176,7 +180,7 @@ export default function Home() {
         </header>
 
         {/* Hero Section */}
-        <section className="relative h-[80vh] w-full overflow-hidden">
+        <section className="relative h-[90vh] w-full overflow-hidden">
           <div className="absolute inset-0 bg-black/40"></div>
           <Image
             src={HERO}
@@ -355,12 +359,24 @@ function ServicesSection() {
       price: t("services.items.nailRemoval.price"),
       icon: "🌟",
     },
-    {
-      title: t("services.items.pedicure.title"),
-      description: t("services.items.pedicure.description"),
-      price: t("services.items.pedicure.price"),
-      icon: "🦶🏼",
-    },
+     {
+       title: t("services.items.laminadoCejas.title"),
+       description: t("services.items.laminadoCejas.description"),
+       price: t("services.items.laminadoCejas.price"),
+       icon: "👁️‍🗨️",
+     },
+     {
+       title: t("services.items.micropigmentacionCejas.title"),
+       description: t("services.items.micropigmentacionCejas.description"),
+       price: t("services.items.micropigmentacionCejas.price"),
+       icon: "✨",
+     },
+     {
+       title: t("services.items.micropigmentacionLabios.title"),
+       description: t("services.items.micropigmentacionLabios.description"),
+       price: t("services.items.micropigmentacionLabios.price"),
+       icon: "💋",
+     },
   ];
 
   return (
@@ -392,9 +408,13 @@ function GallerySection() {
 
   const galleryImages = [
     NAIL2,
+    CEJAS1,
     NAIL3,
+    LABIOS,
     NAIL4,
+    CEJAS2,
     NAIL5,
+    LAMINADO,
     NAIL6,
     NAIL7,
     NAIL8,
@@ -423,33 +443,79 @@ function GallerySection() {
 
 function TestimonialsSection() {
   const { t } = useTranslation();
+  const [currentPage, setCurrentPage] = useState(0);
 
   const testimonials = [
     {
       key: "sarah",
-      name: "Sarah M.",
-      text: "Alicia is amazing! My nails have never looked better. The salon is clean, modern, and so relaxing.",
+      name: t("testimonials.items.sarah.name"),
+      text: t("testimonials.items.sarah.text"),
+      profession: t("testimonials.items.sarah.profession"),
       rating: 5,
       image:
         "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
     },
     {
       key: "jessica",
-      name: "Jessica T.",
-      text: "I've been getting my lashes done here for months. The results are always perfect and last so long!",
+      name: t("testimonials.items.jessica.name"),
+      text: t("testimonials.items.jessica.text"),
+      profession: t("testimonials.items.jessica.profession"),
       rating: 5,
       image:
         "https://plus.unsplash.com/premium_photo-1683817397904-d4465651a071?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
     },
     {
       key: "emma",
-      name: "Emma L.",
-      text: "Best nail salon in town! The attention to detail is incredible and the staff is so friendly.",
+      name: t("testimonials.items.emma.name"),
+      text: t("testimonials.items.emma.text"),
+      profession: t("testimonials.items.emma.profession"),
       rating: 5,
       image:
         "https://plus.unsplash.com/premium_photo-1668485966810-bcaa10f47781?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
     },
+    {
+      key: "laura",
+      name: t("testimonials.items.laura.name"),
+      text: t("testimonials.items.laura.text"),
+      profession: t("testimonials.items.laura.profession"),
+      rating: 5,
+      image:
+        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+    },
+    {
+      key: "sofia",
+      name: t("testimonials.items.sofia.name"),
+      text: t("testimonials.items.sofia.text"),
+      profession: t("testimonials.items.sofia.profession"),
+      rating: 5,
+      image:
+        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+    },
+    {
+      key: "ana",
+      name: t("testimonials.items.ana.name"),
+      text: t("testimonials.items.ana.text"),
+      profession: t("testimonials.items.ana.profession"),
+      rating: 5,
+      image:
+        "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+    },
   ];
+
+  const testimonialsPerPage = 3;
+  const totalPages = Math.ceil(testimonials.length / testimonialsPerPage);
+  const currentTestimonials = testimonials.slice(
+    currentPage * testimonialsPerPage,
+    (currentPage + 1) * testimonialsPerPage
+  );
+
+  const nextPage = () => {
+    setCurrentPage((prev) => (prev + 1) % totalPages);
+  };
+
+  const prevPage = () => {
+    setCurrentPage((prev) => (prev - 1 + totalPages) % totalPages);
+  };
 
   return (
     <section id="testimonials" className="bg-pink-50 py-16 md:py-20">
@@ -464,10 +530,72 @@ function TestimonialsSection() {
             </p>
             <div className="mx-auto mt-4 h-1 w-20 bg-pink-400"></div>
           </div>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {testimonials.map((testimonial, index) => (
-              <TestimonialCard key={index} testimonial={testimonial} />
-            ))}
+          
+          <div className="relative">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {currentTestimonials.map((testimonial, index) => (
+                <TestimonialCard key={index} testimonial={testimonial} />
+              ))}
+            </div>
+            
+            {/* Navigation arrows */}
+            <div className="mt-8 flex justify-center gap-4">
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={prevPage}
+                className="border-pink-400 text-pink-400 hover:bg-pink-50"
+                disabled={totalPages <= 1}
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+              </Button>
+              
+              <div className="flex items-center gap-2">
+                {Array.from({ length: totalPages }, (_, i) => (
+                  <button
+                    key={i}
+                    onClick={() => setCurrentPage(i)}
+                    className={`h-2 w-2 rounded-full transition-colors ${
+                      i === currentPage ? "bg-pink-400" : "bg-gray-300"
+                    }`}
+                  />
+                ))}
+              </div>
+              
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={nextPage}
+                className="border-pink-400 text-pink-400 hover:bg-pink-50"
+                disabled={totalPages <= 1}
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+              </Button>
+            </div>
           </div>
         </div>
       </div>
@@ -540,7 +668,6 @@ function LocationSection() {
                       <Clock className="mr-3 h-5 w-5 text-pink-400" />
                       <div className="text-gray-600">
                         <p>{t("location.hours.weekdays")}</p>
-                        <p>{t("location.hours.sunday")}</p>
                       </div>
                     </div>
                   </div>
@@ -576,7 +703,7 @@ function Footer() {
           <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
             <div>
               <h3 className="mb-2 text-2xl font-bold text-pink-400">
-                Ali Nails
+                Ali Nails & Beauty
               </h3>
               <p className="text-gray-400">{t("footer.slogan")}</p>
             </div>

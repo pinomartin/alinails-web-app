@@ -13,8 +13,8 @@
     "bookNow": "Book Now"
   },
   "hero": {
-    "title": "Elevate Your Beauty",
-    "subtitle": "Premium nail and eyelash extension services tailored to enhance your natural beauty",
+    "title": "Integral Beauty in One Place",
+    "subtitle": "Nails, eyebrows and lips with professional techniques to enhance your natural style.",
     "bookAppointment": "Book Appointment",
     "viewServices": "View Services"
   },
@@ -22,9 +22,8 @@
     "title": "About Me",
     "subtitle": "Passionate About Beauty",
     "paragraph1": "Hello everyone! My name is Alicia, and the world of beauty has always been my passion.",
-    "paragraph2": "I started this journey over 20 years ago, and I can proudly say that I love my job. I specialize in manicures, makeup, and eyelash extensions, and I have recently started training in micropigmentation to continue offering the best to my clients. I love constantly learning and staying up to date with the latest techniques to provide high-quality service.",
+    "paragraph2": "Over 20 years ago, I began this journey, and I can proudly say that I truly love my work. I specialize in manicures, makeup, eyelash extensions, lip and eyebrow micropigmentation, as well as brow lamination. I love staying in constant learning and updating myself with the latest techniques to provide high-quality service.",
     "paragraph3": "For me, beauty is more than just an aesthetic detail—it’s a form of self-expression and self-care. I truly enjoy seeing how even the smallest changes can make someone feel more confident and happy. I am a kind and friendly person, and I always give my best to ensure that every visit is a special experience.",
-    "paragraph4": "For me, beauty is more than just an aesthetic detail—it’s a form of self-expression and self-care. I truly enjoy seeing how even the smallest changes can make someone feel more confident and happy. I am a kind and friendly person, and I always give my best to ensure that every visit is a special experience.",
     "stats": {
       "experience": "Years Experience",
       "clients": "Happy Clients",
@@ -33,7 +32,7 @@
   },
   "services": {
     "title": "Our Services",
-    "subtitle": "We offer a wide range of premium nail and eyelash services to enhance your natural beauty",
+    "subtitle": "We offer exclusive beauty experiences in nails, brows, lashes, and lips to bring out the best version of you.",
     "bookNow": "Book Now",
     "items": {
       "manicure": {
@@ -61,11 +60,21 @@
         "description": "Gentle removal of gel polish or acrylic without damaging the natural nail.",
         "price": "From $5"
       },
-      "pedicure": {
-        "title": "Gel Polish Pedicure",
-        "description": "Pedicure with cuticle care and long-lasting gel polish application.",
-        "price": "From $15"
-      }
+       "laminadoCejas": {
+         "title": "Eyebrow Lamination",
+         "description": "Define and enhance your gaze naturally: shaping, lifting and fixing the eyebrow for a uniform and luminous effect.",
+         "price": "€50"
+       },
+       "micropigmentacionCejas": {
+         "title": "Eyebrow Micropigmentation",
+         "description": "Semi-permanent procedure that adds volume and shape to your eyebrows with a precise and lasting result adapted to your facial style.",
+         "price": "€299"
+       },
+       "micropigmentacionLabios": {
+         "title": "Lip Micropigmentation",
+         "description": "Adds color, contour and harmony to your lips with idealized tone and shape, achieving a defined and long-lasting finish.",
+         "price": "€299"
+       }
     }
   },
   "gallery": {
@@ -93,6 +102,21 @@
         "name": "Greta G.",
         "text": "Excellent!! The place is super clean and cozy, Ali is very professional, sweet, and detail-oriented. I was absolutely thrilled! Thank you so much.",
         "profession": "Midwife"
+      },
+      "laura": {
+        "name": "Laura M.",
+        "text": "The eyebrow lamination Alicia did for me is incredible. My eyebrows have never looked so perfect and natural. I'll definitely be back for more treatments.",
+        "profession": "Graphic Designer"
+      },
+      "sofia": {
+        "name": "Sofia R.",
+        "text": "Eyebrow micropigmentation completely changed my morning routine. Alicia is an artist, the result is super natural and long-lasting. 100% recommended.",
+        "profession": "Psychologist"
+      },
+      "ana": {
+        "name": "Ana P.",
+        "text": "Lip micropigmentation was an incredible experience. Alicia helped me choose the perfect color and the result exceeded my expectations. My lips look perfect.",
+        "profession": "Lawyer"
       }
     }
   },
@@ -104,9 +128,7 @@
     "phone": "+34 655 71 91 45",
     "email": "alicianails.es@gmail.com",
     "hours": {
-      "weekdays": "Monday - Saturday: 8am - 8pm",
-      "saturday": "Saturday: 10am - 6pm",
-      "sunday": "Sunday: Closed"
+      "weekdays": "Monday - Sunday: 9am - 7pm"
     },
     "bookAppointment": "Book Appointment",
     "mapLoading": "Map Loading..."

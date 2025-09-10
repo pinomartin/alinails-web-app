@@ -42,7 +42,9 @@ export default function BookingForm() {
     { value: "acrylicNails", label: t("services.items.acrylicNails.title") },
     { value: "eyelashExtensions", label: t("services.items.eyelashExtensions.title") },
     { value: "nailRemoval", label: t("services.items.nailRemoval.title") },
-    { value: "Pedicure", label: t("services.items.pedicure.title") },
+    { value: "laminadoCejas", label: t("services.items.laminadoCejas.title") },
+    { value: "micropigmentacionCejas", label: t("services.items.micropigmentacionCejas.title") },
+    { value: "micropigmentacionLabios", label: t("services.items.micropigmentacionLabios.title") },
   ]
 
   const timeSlots = [
@@ -66,6 +68,7 @@ export default function BookingForm() {
     "17:30",
     "18:00",
     "18:30",
+    "19:00",
   ]
 
   const handleChange = (field: keyof FormData, value: any) => {
@@ -173,10 +176,10 @@ export default function BookingForm() {
                 selected={formData.date}
                 onSelect={(date) => handleChange("date", date)}
                 disabled={(date) => {
-                  // Disable past dates and Sundays
+                  // Disable past dates only
                   const today = new Date()
                   today.setHours(0, 0, 0, 0)
-                  return date < today || date.getDay() === 0
+                  return date < today
                 }}
                 locale={language === "es" ? es : undefined}
               />

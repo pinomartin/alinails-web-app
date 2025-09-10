@@ -11,7 +11,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ali Nails",
+  title: "Ali Nails & Beauty",
   description:
     "Professional nail salon services in [your location]. Specializing in manicures, pedicures, nail art and more.",
   keywords:
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_ES",
     url: "https://beautylashandnail.com",
-    title: "AliNails | Premium Nail and Eyelash Services",
+    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
-    siteName: "AliNails",
+    siteName: "AliNails&Beauty",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AliNails | Premium Nail and Eyelash Services",
+    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
   },

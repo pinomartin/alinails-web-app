@@ -13,8 +13,8 @@
     "bookNow": "Reservar Ahora"
   },
   "hero": {
-    "title": "Eleva Tu Belleza",
-    "subtitle": "Servicios premium de uñas y extensiones de pestañas diseñados para realzar tu belleza natural",
+    "title": "Belleza integral en un solo lugar",
+    "subtitle": "Uñas, cejas y labios con técnicas profesionales para realzar tu estilo natural.",
     "bookAppointment": "Reservar Cita",
     "viewServices": "Ver Servicios"
   },
@@ -22,7 +22,7 @@
     "title": "Un poco sobre mi",
     "subtitle": "Apasionada Por La Belleza",
     "paragraph1": "Hola a tod@s, mi nombre es Alicia y el mundo de la estética siempre ha sido mi pasión.",
-    "paragraph2": "Hace más de 20 años inicié este camino, y con orgullo puedo decir que amo mi trabajo. Me especializo en manicura, maquillaje y extensiones de pestañas, y recientemente he comenzado a formarme en micropigmentación para seguir ofreciendo lo mejor a mis clientas. Me encanta mantenerme en constante aprendizaje y renovarme con las últimas técnicas para brindar un servicio de calidad.",
+    "paragraph2": "Hace más de 20 años inicié este camino, y con orgullo puedo decir que amo mi trabajo. Me especializo en manicura, maquillaje, extensiones de pestañas, micropigmentación de labios y cejas, así como en laminado de cejas. Me encanta mantenerme en constante aprendizaje y renovarme con las últimas técnicas para brindar un servicio de calidad.",
     "paragraph3": "Para mí, la belleza es más que un simple detalle, es una forma de expresión y cuidado personal. Disfruto ver cómo cada persona se siente más segura y feliz con cada pequeño cambio. Soy una persona amable y cercana, y siempre doy lo mejor de mí para que cada visita sea una experiencia especial.",
     "paragraph4": "¡Espero verte pronto para realzar tu belleza y mimarte como te mereces! ",
     "stats": {
@@ -33,7 +33,7 @@
   },
   "services": {
     "title": "Nuestros Servicios",
-    "subtitle": "Ofrecemos una amplia gama de servicios premium de uñas y pestañas para realzar tu belleza natural",
+    "subtitle": "Te ofrecemos experiencias de belleza exclusivas en uñas, cejas, pestañas y labios, para resaltar tu mejor versión.",
     "bookNow": "Reservar Ahora",
     "items": {
       "manicure": {
@@ -61,11 +61,21 @@
         "description": "Eliminación cuidadosa de esmalte semipermanente o acrílico sin dañar la uña natural.",
         "price": "Desde 5€"
       },
-      "pedicure": {
-        "title": "Esmaltado semipermanente en pies",
-        "description": "Pedicura con cuidado de cutículas y aplicación de esmalte semipermanente de larga duración.",
-        "price": "Desde 15€"
-      }
+       "laminadoCejas": {
+         "title": "Laminado de cejas",
+         "description": "Define y realza tu mirada de forma natural: moldeado, elevación y fijación de la ceja para un efecto uniforme y luminoso.",
+         "price": "50 €"
+       },
+       "micropigmentacionCejas": {
+         "title": "Micropigmentación de cejas",
+         "description": "Procedimiento semipermanente que aporta volumen y forma a tus cejas con un resultado preciso y duradero adaptado a tu estilo facial.",
+         "price": "299 €"
+       },
+       "micropigmentacionLabios": {
+         "title": "Micropigmentación de labios",
+         "description": "Aporta color, contorno y armonía a tus labios con un tono y forma idealizadas, logrando un acabado definido y de larga duración.",
+         "price": "299 €"
+       }
     }
   },
   "gallery": {
@@ -93,6 +103,21 @@
         "name": "Greta G.",
         "text": "Excelente!! El lugar super limpio y cálido, Ali muy profesional, amorosa y detallista, quedé encantada! Muchas gracias.",
         "profession": "Matrona"
+      },
+      "laura": {
+        "name": "Laura M.",
+        "text": "El laminado de cejas que me hizo Alicia es increíble. Mis cejas nunca habían lucido tan perfectas y naturales. Definitivamente volveré por más tratamientos.",
+        "profession": "Diseñadora Gráfica"
+      },
+      "sofia": {
+        "name": "Sofía R.",
+        "text": "La micropigmentación de cejas cambió completamente mi rutina matutina. Alicia es una artista, el resultado es súper natural y duradero. 100% recomendada.",
+        "profession": "Psicóloga"
+      },
+      "ana": {
+        "name": "Ana P.",
+        "text": "La micropigmentación de labios fue una experiencia increíble. Alicia me ayudó a elegir el color perfecto y el resultado superó mis expectativas. Mis labios lucen perfectos.",
+        "profession": "Abogada"
       }
     }
   },
@@ -104,8 +129,7 @@
     "phone": "+34 655 71 91 45",
     "email": "alicianails.es@gmail.com",
     "hours": {
-      "weekdays": "Lunes - Sabado: 8am - 8pm",
-      "sunday": "Domingo: Cerrado"
+      "weekdays": "Lunes - Domingo: 9am - 7pm"
     },
     "bookAppointment": "Reservar Cita",
     "mapLoading": "Cargando Mapa..."
