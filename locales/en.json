@@ -38,27 +38,27 @@
       "manicure": {
         "title": "Gel Polish Manicure",
         "description": "Manicure with cuticle care and long-lasting gel polish application.",
-        "price": "From $15"
+        "price": "From 20€"
       },
       "gelPolish": {
         "title": "Soft Gel",
         "description": "Long-lasting soft gel with a perfect finish.",
-        "price": "From $25"
+        "price": "From 25€"
       },
       "acrylicNails": {
         "title": "Acrylic Nails",
         "description": "Full set of acrylic nails with design options.",
-        "price": "From $28"
+        "price": "From 28€"
       },
       "eyelashExtensions": {
         "title": "Eyelash Extensions",
         "description": "Classic, hybrid, or volume lash extensions.",
-        "price": "From $30"
+        "price": "From 30€"
       },
       "nailRemoval": {
         "title": "Acrylic or Gel Polish Removal",
         "description": "Gentle removal of gel polish or acrylic without damaging the natural nail.",
-        "price": "From $5"
+        "price": "From 5€"
       },
        "laminadoCejas": {
          "title": "Eyebrow Lamination",

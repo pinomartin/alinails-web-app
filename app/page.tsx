@@ -13,7 +13,7 @@ import LanguageSelector from "@/components/language-selector";
 import MobileMenu from "@/components/mobile-menu";
 import BookingForm from "@/components/booking-form";
 import { useTranslation } from "@/hooks/use-translation";
-import LOGO from "@/public/logo.jpg";
+import LOGO from "@/public/logo1.jpeg";
 import HERO from "@/public/img/hero/hero1.png";
 import NAIL2 from "@/public/img/nails/02.jpg";
 import NAIL3 from "@/public/img/nails/03.jpg";
