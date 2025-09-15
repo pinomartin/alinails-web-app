@@ -4,18 +4,6 @@ import { useLanguage } from "@/contexts/language-context"
 import en from "@/locales/en.json"
 import es from "@/locales/es.json"
 
-// Define a recursive type for nested keys (optional but good for type safety)
-// This creates types like 'meta.title' | 'nav.about' | etc.
-// It might become complex for very deep objects.
-// Let's keep it simple for now and use string, adding type safety later if needed.
-// type PathImpl<T, Key extends keyof T> = Key extends string
-//   ? T[Key] extends Record<string, any>
-//     ? `${Key}.${PathImpl<T[Key], keyof T[Key]>}` | `${Key}`
-//     : `${Key}`
-//   : never;
-// type Path<T> = PathImpl<T, keyof T>;
-// type TranslationKey = Path<typeof en>;
-
 export function useTranslation() {
   const { language } = useLanguage()
 
