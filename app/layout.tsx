@@ -1,8 +1,9 @@
 import type React from "react";
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css";
 import { LanguageProvider } from "@/contexts/language-context";
+import "./globals.css";
+import { SITE_NAME } from "@/constants";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -11,7 +12,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Ali Nails & Beauty",
+  title: SITE_NAME,
   description:
     "Professional nail salon services in [your location]. Specializing in manicures, pedicures, nail art and more.",
   keywords:
@@ -31,7 +32,7 @@ export const metadata: Metadata = {
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
   },
-  verification: { google: "Zx1_DbwAVCrwm2fiiSCXxV54cfg9QWZCqWHZ5-OdiUc" },
+  verification: { google: process.env.NEXT_PUBLIC_GOOGLE_VERIFICATION },
   robots: {
     index: true,
     follow: true,
@@ -47,10 +48,13 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.className} antialiased`}>
-        <LanguageProvider>{children}</LanguageProvider>
+        <LanguageProvider>
+          <LanguageWrapper>{children}</LanguageWrapper>
+        </LanguageProvider>
       </body>
     </html>
   );
 }
 
 import "./globals.css";
+import LanguageWrapper from "@/components/language-wrapper";

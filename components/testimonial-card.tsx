@@ -1,21 +1,21 @@
-"use client"
+"use client";
 
-import Image from "next/image"
-import { Card, CardContent } from "@/components/ui/card"
-import { useTranslation } from "@/hooks/use-translation"
+import Image from "next/image";
+import { Card, CardContent } from "@/components/ui/card";
+import { useTranslation } from "@/hooks/use-translation";
 
 interface TestimonialProps {
   testimonial: {
-    name: string
-    text: string
-    rating: number
-    image: string
-    key: string
-  }
+    name: string;
+    text: string;
+    rating: number;
+    image: string;
+    key: string;
+  };
 }
 
 export default function TestimonialCard({ testimonial }: TestimonialProps) {
-  const { t } = useTranslation()
+  const { t } = useTranslation();
 
   return (
     <Card className="overflow-hidden transition-all duration-300 hover:shadow-lg">
@@ -24,15 +24,21 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
           <div className="relative h-16 w-16 overflow-hidden rounded-full">
             <Image
               src={testimonial.image || "/placeholder.svg"}
-              alt={`${t(`testimonials.items.${testimonial.key}.name`)} - Happy client`}
+              alt={`${t(
+                `testimonials.items.${testimonial.key}.name`
+              )} - Happy client`}
               fill
               className="object-cover"
               sizes="64px"
             />
           </div>
           <div>
-            <h4 className="font-semibold text-gray-800">{t(`testimonials.items.${testimonial.key}.name`)}</h4>
-            <p className="text-xs text-gray-500">{t(`testimonials.items.${testimonial.key}.profession`)}</p>
+            <h4 className="font-semibold text-gray-800">
+              {t(`testimonials.items.${testimonial.key}.name`)}
+            </h4>
+            <p className="text-xs text-gray-500">
+              {t(`testimonials.items.${testimonial.key}.profession`)}
+            </p>
             <div className="flex text-yellow-400">
               {[...Array(5)].map((_, i) => (
                 <svg
@@ -54,9 +60,10 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
             </div>
           </div>
         </div>
-        <p className="text-gray-600">{t(`testimonials.items.${testimonial.key}.text`)}</p>
+        <p className="text-gray-600">
+          {t(`testimonials.items.${testimonial.key}.text`)}
+        </p>
       </CardContent>
     </Card>
-  )
+  );
 }
-
