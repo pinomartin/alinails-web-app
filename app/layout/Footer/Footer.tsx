@@ -29,7 +29,7 @@ function Footer() {
             </div>
             <div className="flex gap-4">
               <a
-                href="https://www.instagram.com/alinailsalicia?igsh=MWVvOGg1NW1wdzJwMQ=="
+                href="https://www.instagram.com/amclinicbeauty_"
                 className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1C1C1C] text-white transition-colors hover:bg-[#FF8F8F] hover:text-[#0A0A0A]"
                 aria-label={t("footer.instagram")}
                 target="_blank"
