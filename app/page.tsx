@@ -4,7 +4,6 @@ import { useState } from "react";
 import MobileMenu from "@/components/mobile-menu";
 import { useTranslation } from "@/hooks/use-translation";
 import { ServicesSection } from "./layout/Services";
-import { GallerySection } from "./layout/Gallery";
 import { TestimonialsSection } from "./layout/Testimonials";
 import { Footer } from "./layout/Footer";
 import { LocationSection } from "./layout/LocationSection/LocationSection";
@@ -19,7 +18,7 @@ export default function Home() {
   const { t } = useTranslation();
 
   return (
-    <main className="min-h-screen bg-white" role="main" id="main-content">
+    <main className="min-h-screen bg-black" role="main" id="main-content">
       {/* WhatsApp Button */}
       <WhatsAppButton />
 
@@ -37,9 +36,6 @@ export default function Home() {
 
       {/* Services Section */}
       <ServicesSection />
-
-      {/* Gallery Section */}
-      <GallerySection />
 
       {/* Testimonials Section */}
       <TestimonialsSection />

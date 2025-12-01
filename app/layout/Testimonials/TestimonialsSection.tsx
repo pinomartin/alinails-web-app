@@ -24,7 +24,7 @@ function TestimonialsSection() {
       profession: t("testimonials.items.jessica.profession"),
       rating: 5,
       image:
-        "https://plus.unsplash.com/premium_photo-1683817397904-d4465651a071?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+        "https://images.pexels.com/photos/7051/fashion-woman-girl-forest.jpg",
     },
     {
       key: "emma",
@@ -80,82 +80,84 @@ function TestimonialsSection() {
   };
 
   return (
-    <section id="testimonials" className="bg-pink-50 py-16 md:py-20">
-      <div className="container mx-auto max-w-6xl px-4">
-        <div className="mb-12 text-center">
-          <h2 className="mb-4 text-3xl font-bold text-gray-800">
-            {t("testimonials.title")}
-          </h2>
-          <p className="mx-auto max-w-2xl text-gray-600">
-            {t("testimonials.subtitle")}
-          </p>
-          <div className="mx-auto mt-4 h-1 w-20 bg-pink-400" />
-        </div>
-
-        <div className="relative">
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {currentTestimonials.map((testimonial, index) => (
-              <TestimonialCard key={index} testimonial={testimonial} />
-            ))}
+    <section id="testimonials" className="bg-[#111111] py-16 md:py-20">
+      <div className="container mx-auto px-4">
+        <div className="mx-auto max-w-6xl">
+          <div className="mb-12 text-center">
+            <h2 className="mb-4 text-3xl font-bold text-white">
+              {t("testimonials.title")}
+            </h2>
+            <p className="mx-auto max-w-2xl text-gray-300">
+              {t("testimonials.subtitle")}
+            </p>
+            <div className="mx-auto mt-4 h-1 w-20 bg-[#FF8F8F]"></div>
           </div>
 
-          {/* Navigation arrows */}
-          <div className="mt-8 flex justify-center gap-4">
-            <Button
-              variant="outline"
-              size="icon"
-              onClick={prevPage}
-              className="border-pink-400 text-pink-400 hover:bg-pink-50"
-              disabled={totalPages <= 1}
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <polyline points="15,18 9,12 15,6" />
-              </svg>
-            </Button>
-
-            <div className="flex items-center gap-2">
-              {Array.from({ length: totalPages }, (_, i) => (
-                <button
-                  key={i}
-                  onClick={() => setCurrentPage(i)}
-                  className={`h-2 w-2 rounded-full transition-colors ${
-                    i === currentPage ? "bg-pink-400" : "bg-gray-300"
-                  }`}
-                />
+          <div className="relative">
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {currentTestimonials.map((testimonial, index) => (
+                <TestimonialCard key={index} testimonial={testimonial} />
               ))}
             </div>
 
-            <Button
-              variant="outline"
-              size="icon"
-              onClick={nextPage}
-              className="border-pink-400 text-pink-400 hover:bg-pink-50"
-              disabled={totalPages <= 1}
-            >
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
+            {/* Navigation arrows */}
+            <div className="mt-8 flex justify-center gap-4">
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={prevPage}
+                className="border-[#FF8F8F] text-[#FF8F8F] hover:bg-[#3E201E]/40"
+                disabled={totalPages <= 1}
               >
-                <polyline points="9,18 15,12 9,6" />
-              </svg>
-            </Button>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <polyline points="15,18 9,12 15,6"></polyline>
+                </svg>
+              </Button>
+
+              <div className="flex items-center gap-2">
+                {Array.from({ length: totalPages }, (_, i) => (
+                  <button
+                    key={i}
+                    onClick={() => setCurrentPage(i)}
+                    className={`h-2 w-2 rounded-full transition-colors ${
+                      i === currentPage ? "bg-[#FF8F8F]" : "bg-gray-500"
+                    }`}
+                  />
+                ))}
+              </div>
+
+              <Button
+                variant="outline"
+                size="icon"
+                onClick={nextPage}
+                className="border-[#FF8F8F] text-[#FF8F8F] hover:bg-[#3E201E]/40"
+                disabled={totalPages <= 1}
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <polyline points="9,18 15,12 9,6"></polyline>
+                </svg>
+              </Button>
+            </div>
           </div>
         </div>
       </div>

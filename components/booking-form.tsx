@@ -1,25 +1,35 @@
-"use client"
+"use client";
 
-import type React from "react"
+import type React from "react";
 
-import { useState } from "react"
-import { useTranslation } from "@/hooks/use-translation"
-import { useLanguage } from "@/contexts/language-context"
-import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
-import { Label } from "@/components/ui/label"
-import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
-import { Calendar } from "@/components/ui/calendar"
-import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
-import { format } from "date-fns"
-import { es } from "date-fns/locale"
-import { CalendarIcon, Clock } from "lucide-react"
+import { useState } from "react";
+import { useTranslation } from "@/hooks/use-translation";
+import { useLanguage } from "@/contexts/language-context";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
+import { Calendar } from "@/components/ui/calendar";
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from "@/components/ui/popover";
+import { format } from "date-fns";
+import { es } from "date-fns/locale";
+import { CalendarIcon, Clock } from "lucide-react";
 
 interface FormData {
-  name: string
-  service: string
-  date: Date | undefined
-  time: string
+  name: string;
+  service: string;
+  date: Date | undefined;
+  time: string;
 }
 
 const initialFormData: FormData = {
@@ -27,25 +37,34 @@ const initialFormData: FormData = {
   service: "",
   date: undefined,
   time: "",
-}
+};
 export default function BookingForm() {
-  const { t } = useTranslation()
-  const { language } = useLanguage()
-  const [formData, setFormData] = useState<FormData>(initialFormData)
+  const { t } = useTranslation();
+  const { language } = useLanguage();
+  const [formData, setFormData] = useState<FormData>(initialFormData);
 
-  const [errors, setErrors] = useState<Partial<FormData>>({})
-  const [isSubmitting, setIsSubmitting] = useState(false)
+  const [errors, setErrors] = useState<Partial<FormData>>({});
+  const [isSubmitting, setIsSubmitting] = useState(false);
 
   const services = [
     { value: "manicure", label: t("services.items.manicure.title") },
     { value: "gelPolish", label: t("services.items.gelPolish.title") },
     { value: "acrylicNails", label: t("services.items.acrylicNails.title") },
-    { value: "eyelashExtensions", label: t("services.items.eyelashExtensions.title") },
+    {
+      value: "eyelashExtensions",
+      label: t("services.items.eyelashExtensions.title"),
+    },
     { value: "nailRemoval", label: t("services.items.nailRemoval.title") },
     { value: "laminadoCejas", label: t("services.items.laminadoCejas.title") },
-    { value: "micropigmentacionCejas", label: t("services.items.micropigmentacionCejas.title") },
-    { value: "micropigmentacionLabios", label: t("services.items.micropigmentacionLabios.title") },
-  ]
+    {
+      value: "micropigmentacionCejas",
+      label: t("services.items.micropigmentacionCejas.title"),
+    },
+    {
+      value: "micropigmentacionLabios",
+      label: t("services.items.micropigmentacionLabios.title"),
+    },
+  ];
 
   const timeSlots = [
     "09:00",
@@ -69,56 +88,66 @@ export default function BookingForm() {
     "18:00",
     "18:30",
     "19:00",
-  ]
+  ];
 
   const handleChange = (field: keyof FormData, value: any) => {
-    setFormData((prev) => ({ ...prev, [field]: value }))
+    setFormData((prev) => ({ ...prev, [field]: value }));
     // Clear error when field is updated
     if (errors[field]) {
-      setErrors((prev) => ({ ...prev, [field]: undefined }))
+      setErrors((prev) => ({ ...prev, [field]: undefined }));
     }
-  }
+  };
 
   const validateForm = (): boolean => {
-    const newErrors: Partial<FormData> = {}
+    const newErrors: Partial<FormData> = {};
 
-    if (!formData.name.trim()) newErrors.name = "required"
+    if (!formData.name.trim()) newErrors.name = "required";
 
-    if (!formData.service) newErrors.service = "required"
-    if (!formData.date) newErrors.date = "required"
-    if (!formData.time) newErrors.time = "required"
+    if (!formData.service) newErrors.service = "required";
+    if (!formData.date) newErrors.date = "required";
+    if (!formData.time) newErrors.time = "required";
 
-    setErrors(newErrors)
-    return Object.keys(newErrors).length === 0
-  }
+    setErrors(newErrors);
+    return Object.keys(newErrors).length === 0;
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault()
+    e.preventDefault();
 
-    if (!validateForm()) return
+    if (!validateForm()) return;
 
-    setIsSubmitting(true)
+    setIsSubmitting(true);
 
     // Format the date according to the locale
     const formattedDate = formData.date
-      ? format(formData.date, "PPP", { locale: language === "es" ? es : undefined })
-      : ""
+      ? format(formData.date, "PPP", {
+          locale: language === "es" ? es : undefined,
+        })
+      : "";
 
     // Create WhatsApp message
     const message =
       language === "es"
-        ? `Hola, estoy interesada en tus servicios:\n\n*Nombre:* ${formData.name}\n*Servicio:* ${services.find((s) => s.value === formData.service)?.label}\n*Fecha:* ${formattedDate}\n*Hora:* ${formData.time}`
-        : `Hello, I'm interested in your services:\n\n*Name:* ${formData.name}\n*Service:* ${services.find((s) => s.value === formData.service)?.label}\n*Date:* ${formattedDate}\n*Time:* ${formData.time}`
+        ? `Hola, estoy interesada en tus servicios:\n\n*Nombre:* ${
+            formData.name
+          }\n*Servicio:* ${
+            services.find((s) => s.value === formData.service)?.label
+          }\n*Fecha:* ${formattedDate}\n*Hora:* ${formData.time}`
+        : `Hello, I'm interested in your services:\n\n*Name:* ${
+            formData.name
+          }\n*Service:* ${
+            services.find((s) => s.value === formData.service)?.label
+          }\n*Date:* ${formattedDate}\n*Time:* ${formData.time}`;
 
     // Encode the message for WhatsApp
-    const encodedMessage = encodeURIComponent(message)
+    const encodedMessage = encodeURIComponent(message);
 
     // Open WhatsApp with the pre-filled message
-    window.open(`https://wa.me/34655719145?text=${encodedMessage}`, "_blank")
+    window.open(`https://wa.me/34655719145?text=${encodedMessage}`, "_blank");
 
-    setIsSubmitting(false)
-    setFormData(initialFormData)
-  }
+    setIsSubmitting(false);
+    setFormData(initialFormData);
+  };
 
   return (
     <form id="booking-form" onSubmit={handleSubmit} className="space-y-4">
@@ -130,15 +159,19 @@ export default function BookingForm() {
           onChange={(e) => handleChange("name", e.target.value)}
           className={errors.name ? "border-red-500" : ""}
         />
-        {errors.name && <p className="text-xs text-red-500">{t(`form.errors.${errors.name}`)}</p>}
+        {errors.name && (
+          <p className="text-xs text-red-500">
+            {t(`form.errors.${errors.name}`)}
+          </p>
+        )}
       </div>
 
-      
-
-      
       <div className="space-y-2">
         <Label htmlFor="service">{t("form.service")}</Label>
-        <Select value={formData.service} onValueChange={(value) => handleChange("service", value)}>
+        <Select
+          value={formData.service}
+          onValueChange={(value) => handleChange("service", value)}
+        >
           <SelectTrigger className={errors.service ? "border-red-500" : ""}>
             <SelectValue placeholder={t("form.selectService")} />
           </SelectTrigger>
@@ -150,7 +183,11 @@ export default function BookingForm() {
             ))}
           </SelectContent>
         </Select>
-        {errors.service && <p className="text-xs text-red-500">{t(`form.errors.${errors.service}`)}</p>}
+        {errors.service && (
+          <p className="text-xs text-red-500">
+            {t(`form.errors.${errors.service}`)}
+          </p>
+        )}
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
@@ -160,11 +197,15 @@ export default function BookingForm() {
             <PopoverTrigger asChild>
               <Button
                 variant="outline"
-                className={`w-full justify-start text-left font-normal ${errors.date ? "border-red-500" : ""}`}
+                className={`w-full justify-start text-left font-normal ${
+                  errors.date ? "border-red-500" : ""
+                }`}
               >
                 <CalendarIcon className="mr-2 h-4 w-4" />
                 {formData.date ? (
-                  format(formData.date, "PPP", { locale: language === "es" ? es : undefined })
+                  format(formData.date, "PPP", {
+                    locale: language === "es" ? es : undefined,
+                  })
                 ) : (
                   <span>{t("form.selectDate")}</span>
                 )}
@@ -177,20 +218,27 @@ export default function BookingForm() {
                 onSelect={(date) => handleChange("date", date)}
                 disabled={(date) => {
                   // Disable past dates only
-                  const today = new Date()
-                  today.setHours(0, 0, 0, 0)
-                  return date < today
+                  const today = new Date();
+                  today.setHours(0, 0, 0, 0);
+                  return date < today;
                 }}
                 locale={language === "es" ? es : undefined}
               />
             </PopoverContent>
           </Popover>
-          {errors.date && <p className="text-xs text-red-500">{t(`form.errors.${errors.date}`)}</p>}
+          {errors.date && (
+            <p className="text-xs text-red-500">
+              {t(`form.errors.${errors.date}`)}
+            </p>
+          )}
         </div>
 
         <div className="space-y-2">
           <Label htmlFor="time">{t("form.time")}</Label>
-          <Select value={formData.time} onValueChange={(value) => handleChange("time", value)}>
+          <Select
+            value={formData.time}
+            onValueChange={(value) => handleChange("time", value)}
+          >
             <SelectTrigger className={errors.time ? "border-red-500" : ""}>
               <SelectValue placeholder={t("form.selectTime")}>
                 {formData.time && (
@@ -209,14 +257,21 @@ export default function BookingForm() {
               ))}
             </SelectContent>
           </Select>
-          {errors.time && <p className="text-xs text-red-500">{t(`form.errors.${errors.time}`)}</p>}
+          {errors.time && (
+            <p className="text-xs text-red-500">
+              {t(`form.errors.${errors.time}`)}
+            </p>
+          )}
         </div>
       </div>
 
-      <Button type="submit" className="w-full bg-pink-400 text-white hover:bg-pink-500" disabled={isSubmitting}>
+      <Button
+        type="submit"
+        className="w-full bg-[#FF8F8F] text-[#0A0A0A] hover:bg-[#EB8686]"
+        disabled={isSubmitting}
+      >
         {isSubmitting ? t("form.submitting") : t("form.submit")}
       </Button>
     </form>
-  )
+  );
 }
-
