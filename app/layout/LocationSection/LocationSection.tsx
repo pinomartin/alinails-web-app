@@ -11,13 +11,13 @@ function LocationSection() {
       <div className="container mx-auto px-4">
         <div className="mx-auto max-w-6xl">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 text-3xl font-bold text-gray-800">
+            <h2 className="mb-4 text-3xl font-bold text-white">
               {t("location.title")}
             </h2>
-            <p className="mx-auto max-w-2xl text-gray-600">
+            <p className="mx-auto max-w-2xl text-gray-300">
               {t("location.subtitle")}
             </p>
-            <div className="mx-auto mt-4 h-1 w-20 bg-pink-400" />
+            <div className="mx-auto mt-4 h-1 w-20 bg-[#FF8F8F]"></div>
           </div>
           <div className="flex flex-col gap-8 md:flex-row">
             <div className="w-full md:w-1/2">
@@ -36,43 +36,43 @@ function LocationSection() {
             <div className="w-full md:w-1/2">
               <Card>
                 <CardContent className="p-6">
-                  <h3 className="mb-4 text-2xl font-semibold text-gray-800">
+                  <h3 className="mb-4 text-2xl font-semibold text-white">
                     {t("location.contactInfo")}
                   </h3>
                   <div className="space-y-4">
                     <div className="flex items-center">
-                      <MapPin className="mr-3 h-5 w-5 text-pink-400" />
-                      <span className="text-gray-600">
+                      <MapPin className="mr-3 h-5 w-5 text-[#FF8F8F]" />
+                      <span className="text-gray-300">
                         {t("location.address")}
                       </span>
                     </div>
                     <div className="flex items-center">
-                      <Phone className="mr-3 h-5 w-5 text-pink-400" />
+                      <Phone className="mr-3 h-5 w-5 text-[#FF8F8F]" />
                       <a
                         href="tel:+34655719145"
-                        className="text-gray-600 hover:text-pink-400 transition-colors"
+                        className="text-gray-300 transition-colors hover:text-[#FF8F8F]"
                       >
                         {t("location.phone")}
                       </a>
                     </div>
                     <div className="flex items-center">
-                      <Mail className="mr-3 h-5 w-5 text-pink-400" />
+                      <Mail className="mr-3 h-5 w-5 text-[#FF8F8F]" />
                       <a
                         href="mailto:alicianails.es@gmail.com"
-                        className="text-gray-600 hover:text-pink-400 transition-colors"
+                        className="text-gray-300 transition-colors hover:text-[#FF8F8F]"
                       >
                         {t("location.email")}
                       </a>
                     </div>
                     <div className="flex items-center">
-                      <Clock className="mr-3 h-5 w-5 text-pink-400" />
-                      <div className="text-gray-600">
+                      <Clock className="mr-3 h-5 w-5 text-[#FF8F8F]" />
+                      <div className="text-gray-300">
                         <p>{t("location.hours.weekdays")}</p>
                       </div>
                     </div>
                   </div>
                   <Button
-                    className="mt-6 w-full bg-pink-400 text-white hover:bg-pink-500"
+                    className="mt-6 w-full bg-[#FF8F8F] text-[#0A0A0A] hover:bg-[#EB8686]"
                     onClick={() => {
                       const bookingForm =
                         document.getElementById("booking-form");

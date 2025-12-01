@@ -1,14 +1,20 @@
 import type React from "react";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import { LanguageProvider } from "@/contexts/language-context";
+import { Inter, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import { LanguageProvider } from "@/contexts/language-context";
 import { SITE_NAME } from "@/constants";
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-inter",
+});
+
+const playfair = Playfair_Display({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-playfair",
 });
 
 export const metadata: Metadata = {
@@ -21,14 +27,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_ES",
     url: "https://beautylashandnail.com",
-    title: "AliNails & Beauty | Premium Nail and Eyelash Services",
+    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
-    siteName: "AliNails & Beauty",
+    siteName: "AliNails&Beauty",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AliNails & Beauty | Premium Nail and Eyelash Services",
+    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
   },
@@ -47,14 +53,9 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.className} antialiased`}>
-        <LanguageProvider>
-          <LanguageWrapper>{children}</LanguageWrapper>
-        </LanguageProvider>
+      <body className={`${inter.variable} ${playfair.variable} antialiased`}>
+        <LanguageProvider>{children}</LanguageProvider>
       </body>
     </html>
   );
 }
-
-import "./globals.css";
-import LanguageWrapper from "@/components/language-wrapper";

@@ -7,16 +7,13 @@
   "nav": {
     "about": "About",
     "services": "Services",
-    "gallery": "Gallery",
     "testimonials": "Testimonials",
     "location": "Location",
     "bookNow": "Book Now"
   },
   "hero": {
-    "title": "Integral Beauty in One Place",
-    "subtitle": "Nails, eyebrows and lips with professional techniques to enhance your natural style.",
-    "bookAppointment": "Book Appointment",
-    "viewServices": "View Services"
+    "title": "Natural beauty, precise and designed for you",
+    "subtitle": "Specialists in manicure, micropigmentation, and eyebrow and lip care."
   },
   "about": {
     "title": "About Me",
@@ -35,6 +32,24 @@
     "title": "Our Services",
     "subtitle": "We offer exclusive beauty experiences in nails, brows, lashes, and lips to bring out the best version of you.",
     "bookNow": "Book Now",
+    "blocks": {
+      "nails": {
+        "title": "Nails",
+        "description": "Semi-permanent polish, soft gel, and bespoke acrylic enhancements for a flawless finish."
+      },
+      "microblading": {
+        "title": "Brow Microblading",
+        "description": "Precision micropigmentation that shapes and fills your brows while respecting your natural features."
+      },
+      "lips": {
+        "title": "Lip Micropigmentation",
+        "description": "Even color and defined contour for healthy-looking lips all day long."
+      },
+      "lashes": {
+        "title": "Lash Lifting",
+        "description": "Lift and set your natural lashes for an open-eye effect without extensions."
+      }
+    },
     "items": {
       "manicure": {
         "title": "Gel Polish Manicure",
@@ -78,13 +93,6 @@
        }
     }
   },
-  "gallery": {
-    "title": "Our Gallery",
-    "subtitle": "Browse through our portfolio of nail designs and eyelash extensions",
-    "previous": "Previous image",
-    "next": "Next image",
-    "goToSlide": "Go to slide"
-  },
   "testimonials": {
     "title": "Client Testimonials",
     "subtitle": "See what our clients have to say about their experience",
@@ -96,7 +104,7 @@
       },
       "jessica": {
         "name": "Alba D.",
-        "text": "I've never had a better experience with manicures, pedicures, gel nails with all kinds of designs, and lash extensions. The owner is lovely and very professional, with many years of experience. It's a trustworthy, high-quality place where I’ve had all sorts of nail art done — from 3D gel designs to hand-drawn art and effects like the baby boomer style. 100% recommended.",
+        "text": "Excellent professional and service. Ali gave me an impeccable and personalized manicure, assessing my needs so that it would last as long as possible. I wanted to highlight how clean all the tools and the workspace were — something I’ve seen in very few places. On top of that, the treatment is unbeatable; Ali is a sweetheart. It was my first time, but definitely not the last. I’ll be coming back 100%.",
         "profession": "Teacher"
       },
       "emma": {

@@ -7,16 +7,13 @@
   "nav": {
     "about": "Sobre mi",
     "services": "Servicios",
-    "gallery": "Galería",
     "testimonials": "Testimonios",
     "location": "Ubicación",
     "bookNow": "Reservar Ahora"
   },
   "hero": {
-    "title": "Belleza integral en un solo lugar",
-    "subtitle": "Uñas, cejas y labios con técnicas profesionales para realzar tu estilo natural.",
-    "bookAppointment": "Reservar Cita",
-    "viewServices": "Ver Servicios"
+    "title": "Belleza natural, precisa y diseñada para vos",
+    "subtitle": "Especialistas en manicura, micropigmentación y cuidado de cejas y labios."
   },
   "about": {
     "title": "Un poco sobre mi",
@@ -35,6 +32,24 @@
     "title": "Nuestros Servicios",
     "subtitle": "Te ofrecemos experiencias de belleza exclusivas en uñas, cejas, pestañas y labios, para resaltar tu mejor versión.",
     "bookNow": "Reservar Ahora",
+    "blocks": {
+      "nails": {
+        "title": "Uñas",
+        "description": "Esmaltado semipermanente, soft gel y uñas acrílicas personalizadas para un acabado impecable."
+      },
+      "microblading": {
+        "title": "Microblading en cejas",
+        "description": "Micropigmentación precisa que define y rellena tus cejas respetando la forma natural de tu rostro."
+      },
+      "lips": {
+        "title": "Micropigmentación de labios",
+        "description": "Color uniforme y contorno definido para unos labios con aspecto saludable durante todo el día."
+      },
+      "lashes": {
+        "title": "Lifting de pestañas",
+        "description": "Curvatura y fijación de tus pestañas naturales para una mirada abierta sin extensiones."
+      }
+    },
     "items": {
       "manicure": {
         "title": "Esmaltado semipermanente",
@@ -78,13 +93,6 @@
        }
     }
   },
-  "gallery": {
-    "title": "Nuestra Galería",
-    "subtitle": "Explora nuestro portafolio de diseños de uñas y extensiones de pestañas",
-    "previous": "Imagen anterior",
-    "next": "Siguiente imagen",
-    "goToSlide": "Ir a la diapositiva"
-  },
   "testimonials": {
     "title": "Testimonios de Clientes",
     "subtitle": "Mira lo que nuestros clientes dicen sobre su experiencia",
@@ -96,7 +104,7 @@
       },
       "jessica": {
         "name": "Alba D.",
-        "text": "No me han hecho la manicura, pedicura, uñas de gel con todo tipo de diseños y las pestañas mejor en ningún sitio. La dueña es encantadora y muy profesional, con muchos años de experiencia. Sitio de confianza y de mucha calidad en el que me han hecho todo tipo de diseños en las manos ya sea en relieve con gel, dibujos a mano o efectos como el efecto baby boomer entre otros. 100% recomendable.",
+        "text": "Excelente profesional y servicio. Ali me hizo una manicura impecable y personalizada, evaluando mis necesidades para que sea lo más duradera posible. Quería resaltar la limpieza de todo el material y del gabinete, como en pocos sitios he visto. Además, el trato es inmejorable, Ali un sol. Ha sido mi primera vez y no la única, repetiré 100%.",
         "profession": "Profesora"
       },
       "emma": {
