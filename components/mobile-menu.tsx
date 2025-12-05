@@ -43,7 +43,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   return (
     <div className="fixed inset-0 z-50 flex flex-col bg-[#0A0A0A]/90">
       <div className="flex items-center justify-between border-b p-4">
-        <h2 className="text-xl font-semibold text-pink-400">
+        <h2 className="text-xl font-semibold text-primary">
           Ali Nails & Beauty
         </h2>
         <Button
@@ -62,7 +62,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
             <li key={item.href}>
               <a
                 href={item.href}
-                className="block text-lg font-medium text-white-800 transition-colors hover:text-pink-400"
+                className="block text-lg font-medium text-white-800 transition-colors hover:text-primary"
                 onClick={(e) => {
                   e.preventDefault();
                   onClose();
@@ -80,7 +80,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
 
       <div className="border-t p-4">
         <Button
-          className="w-full bg-pink-400 text-white hover:bg-pink-500"
+          className="w-full bg-primary text-white hover:bg-primary/80"
           onClick={() => {
             onClose();
             const bookingForm = document.getElementById("booking-form");

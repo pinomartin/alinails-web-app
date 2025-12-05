@@ -9,33 +9,6 @@ function TestimonialsSection() {
 
   const testimonials = [
     {
-      key: "sarah",
-      name: t("testimonials.items.sarah.name"),
-      text: t("testimonials.items.sarah.text"),
-      profession: t("testimonials.items.sarah.profession"),
-      rating: 5,
-      image:
-        "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
-    },
-    {
-      key: "jessica",
-      name: t("testimonials.items.jessica.name"),
-      text: t("testimonials.items.jessica.text"),
-      profession: t("testimonials.items.jessica.profession"),
-      rating: 5,
-      image:
-        "https://images.pexels.com/photos/7051/fashion-woman-girl-forest.jpg",
-    },
-    {
-      key: "emma",
-      name: t("testimonials.items.emma.name"),
-      text: t("testimonials.items.emma.text"),
-      profession: t("testimonials.items.emma.profession"),
-      rating: 5,
-      image:
-        "https://plus.unsplash.com/premium_photo-1668485966810-bcaa10f47781?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
-    },
-    {
       key: "laura",
       name: t("testimonials.items.laura.name"),
       text: t("testimonials.items.laura.text"),
@@ -61,6 +34,33 @@ function TestimonialsSection() {
       rating: 5,
       image:
         "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+    },
+    {
+      key: "sarah",
+      name: t("testimonials.items.sarah.name"),
+      text: t("testimonials.items.sarah.text"),
+      profession: t("testimonials.items.sarah.profession"),
+      rating: 5,
+      image:
+        "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+    },
+    {
+      key: "jessica",
+      name: t("testimonials.items.jessica.name"),
+      text: t("testimonials.items.jessica.text"),
+      profession: t("testimonials.items.jessica.profession"),
+      rating: 5,
+      image:
+        "https://images.pexels.com/photos/7051/fashion-woman-girl-forest.jpg",
+    },
+    {
+      key: "emma",
+      name: t("testimonials.items.emma.name"),
+      text: t("testimonials.items.emma.text"),
+      profession: t("testimonials.items.emma.profession"),
+      rating: 5,
+      image:
+        "https://plus.unsplash.com/premium_photo-1668485966810-bcaa10f47781?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
     },
   ];
 
@@ -90,7 +90,7 @@ function TestimonialsSection() {
             <p className="mx-auto max-w-2xl text-gray-300">
               {t("testimonials.subtitle")}
             </p>
-            <div className="mx-auto mt-4 h-1 w-20 bg-[#FF8F8F]"></div>
+            <div className="mx-auto mt-4 h-1 w-20 bg-[#B28405]"></div>
           </div>
 
           <div className="relative">
@@ -106,7 +106,7 @@ function TestimonialsSection() {
                 variant="outline"
                 size="icon"
                 onClick={prevPage}
-                className="border-[#FF8F8F] text-[#FF8F8F] hover:bg-[#3E201E]/40"
+                className="border-[#B28405] text-[#B28405] hover:bg-[#3E201E]/40"
                 disabled={totalPages <= 1}
               >
                 <svg
@@ -130,7 +130,7 @@ function TestimonialsSection() {
                     key={i}
                     onClick={() => setCurrentPage(i)}
                     className={`h-2 w-2 rounded-full transition-colors ${
-                      i === currentPage ? "bg-[#FF8F8F]" : "bg-gray-500"
+                      i === currentPage ? "bg-[#B28405]" : "bg-gray-500"
                     }`}
                   />
                 ))}
@@ -140,7 +140,7 @@ function TestimonialsSection() {
                 variant="outline"
                 size="icon"
                 onClick={nextPage}
-                className="border-[#FF8F8F] text-[#FF8F8F] hover:bg-[#3E201E]/40"
+                className="border-[#B28405] text-[#B28405] hover:bg-[#3E201E]/40"
                 disabled={totalPages <= 1}
               >
                 <svg

@@ -12,8 +12,8 @@
     "bookNow": "Reservar Ahora"
   },
   "hero": {
-    "title": "Belleza natural, precisa y diseñada para vos",
-    "subtitle": "Especialistas en manicura, micropigmentación y cuidado de cejas y labios."
+    "title": "Belleza natural, precisa y diseñada para ti",
+    "subtitle": "Especialistas en manicura, micropigmentación, cuidado de cejas, pestañas y labios."
   },
   "about": {
     "title": "Un poco sobre mi",
@@ -38,8 +38,8 @@
         "description": "Esmaltado semipermanente, soft gel y uñas acrílicas personalizadas para un acabado impecable."
       },
       "microblading": {
-        "title": "Microblading en cejas",
-        "description": "Micropigmentación precisa que define y rellena tus cejas respetando la forma natural de tu rostro."
+        "title": "Micropigmentación efecto polvo y laminado de cejas",
+        "description": "Servicios que realzan tus cejas con acabado difuminado y vello perfectamente definido."
       },
       "lips": {
         "title": "Micropigmentación de labios",

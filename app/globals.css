@@ -3,26 +3,26 @@
 @tailwind utilities;
 
 @layer base {
-:root {
-  --background: 0 0% 3.9%; /* #0A0A0A */
-  --foreground: 0 0% 100%; /* #FFFFFF */
-  --card: 0 0% 8%; /* deep charcoal */
-  --card-foreground: 0 0% 100%;
-  --popover: 0 0% 8%;
-  --popover-foreground: 0 0% 100%;
-  --primary: 0 100% 78%; /* #FF8F8F - soft pink */
-  --primary-foreground: 0 0% 4%;
-  --secondary: 340 45% 25%; /* #5C2838 - deep rose */
-  --secondary-foreground: 0 0% 100%;
-  --muted: 330 25% 35%; /* #6E4D5A - soft mauve */
-  --muted-foreground: 340 20% 70%; /* #C4A8B1 - soft pink-gray */
-  --accent: 350 70% 65%; /* #F28B9A - coral pink */
-  --accent-foreground: 0 0% 4%;
-  --destructive: 0 84% 60%;
-  --destructive-foreground: 0 0% 100%;
-  --border: 340 15% 30%; /* #564850 - rose-tinted gray */
-  --input: 340 15% 30%;
-  --ring: 0 100% 78%;
+  :root {
+    --background: 0 0% 3.9%; /* #0A0A0A */
+    --foreground: 0 0% 100%; /* #FFFFFF */
+    --card: 0 0% 8%; /* deep charcoal */
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 44 97% 36%; /* #B28405 - golden mustard */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 45 87% 50%; /* #EFB810 - bright golden yellow */
+    --secondary-foreground: 0 0% 4%;
+    --muted: 40 35% 25%; /* #5A4A2D - warm brown-gold */
+    --muted-foreground: 45 40% 65%; /* #C4B58A - soft gold-beige */
+    --accent: 35 85% 55%; /* #F5A623 - amber-orange */
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 42 30% 28%; /* #5C5238 - warm golden-brown */
+    --input: 42 30% 28%;
+    --ring: 44 97% 36%;
     --radius: 0.5rem;
   }
 }
@@ -56,4 +56,3 @@ li,
 label {
   font-family: var(--font-inter), "Inter", sans-serif;
 }
-

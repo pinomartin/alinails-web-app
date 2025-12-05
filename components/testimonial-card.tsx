@@ -18,7 +18,7 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
   const { t } = useTranslation();
 
   return (
-    <Card className="overflow-hidden border border-[#3E201E] bg-[#151515] transition-all duration-300 hover:border-[#FF8F8F] hover:shadow-[0_0_25px_rgba(212,175,55,0.25)]">
+    <Card className="overflow-hidden border border-primary/10 bg-[#151515] transition-all duration-300 hover:border-[#B28405] hover:shadow-[0_0_25px_rgba(212,175,55,0.25)]">
       <CardContent className="p-6">
         <div className="mb-4 flex items-center gap-4">
           <div className="relative h-16 w-16 overflow-hidden rounded-full">
@@ -39,7 +39,7 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
             <p className="text-xs text-gray-400">
               {t(`testimonials.items.${testimonial.key}.profession`)}
             </p>
-            <div className="flex text-[#FF8F8F]">
+            <div className="flex text-[#B28405]">
               {[...Array(5)].map((_, i) => (
                 <svg
                   key={i}

@@ -61,7 +61,7 @@ export default function ImageCarousel({ images }: ImageCarouselProps) {
       <Button
         variant="outline"
         size="icon"
-        className="absolute left-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#FF8F8F] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
+        className="absolute left-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#B28405] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
         onClick={goToPrevious}
         aria-label={t("gallery.previous")}
       >
@@ -71,7 +71,7 @@ export default function ImageCarousel({ images }: ImageCarouselProps) {
       <Button
         variant="outline"
         size="icon"
-        className="absolute right-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#FF8F8F] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
+        className="absolute right-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#B28405] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
         onClick={goToNext}
         aria-label={t("gallery.next")}
       >

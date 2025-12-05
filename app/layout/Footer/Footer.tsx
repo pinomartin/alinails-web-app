@@ -21,7 +21,7 @@ function Footer() {
                 className="rounded-full border-4 border-white shadow-lg"
               />
               <div className="flex flex-col justify-center gap-1">
-                <h3 className="mb-2 text-2xl font-bold text-[#FF8F8F]">
+                <h3 className="mb-2 text-2xl font-bold text-[#B28405]">
                   {SITE_NAME}
                 </h3>
                 <p className="text-gray-400">{t("footer.slogan")}</p>
@@ -30,7 +30,7 @@ function Footer() {
             <div className="flex gap-4">
               <a
                 href="https://www.instagram.com/amclinicbeauty_"
-                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1C1C1C] text-white transition-colors hover:bg-[#FF8F8F] hover:text-[#0A0A0A]"
+                className="flex h-10 w-10 items-center justify-center rounded-full bg-[#1C1C1C] text-white transition-colors hover:bg-[#B28405] hover:text-[#0A0A0A]"
                 aria-label={t("footer.instagram")}
                 target="_blank"
                 rel="noopener noreferrer"

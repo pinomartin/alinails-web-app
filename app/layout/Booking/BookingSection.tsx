@@ -10,7 +10,7 @@ function BookingSection() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <Image
-          src="/img/form/form.png"
+          src="/img/form/backgroundForm.png"
           alt="Booking form background"
           fill
           className="object-cover"
@@ -30,7 +30,7 @@ function BookingSection() {
             <p className="mx-auto max-w-2xl text-gray-100 drop-shadow-md">
               {t("form.subtitle")}
             </p>
-            <div className="mx-auto mt-4 h-1 w-20 bg-[#FF8F8F]"></div>
+            <div className="mx-auto mt-4 h-1 w-20 bg-[#B28405]"></div>
           </div>
           <BookingForm />
         </div>

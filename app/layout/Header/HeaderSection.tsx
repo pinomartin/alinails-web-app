@@ -14,7 +14,13 @@ function HeaderSection({
   return (
     <header className="sticky top-0 z-40 border-b border-[#3E201E]/40 bg-[#0A0A0A]/90 backdrop-blur-md">
       <div className="container mx-auto flex h-20 items-center justify-between px-4">
-        <div className="flex items-center gap-2">
+        <button
+          onClick={() => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }}
+          className="flex items-center gap-2 cursor-pointer transition-opacity hover:opacity-80"
+          aria-label="Scroll to top"
+        >
           <div className="relative h-12 w-12 overflow-hidden rounded-full">
             <Image
               src={LOGO}
@@ -24,10 +30,10 @@ function HeaderSection({
               priority
             />
           </div>
-          <h1 className="text-xl font-bold text-[#FF8F8F] sm:text-2xl">
+          <h1 className="text-xl font-bold text-[#B28405] sm:text-2xl transition-colors hover:text-[#EFB810]">
             {SITE_NAME}
           </h1>
-        </div>
+        </button>
         <nav
           className="hidden md:block"
           role="navigation"
@@ -37,7 +43,7 @@ function HeaderSection({
             <li>
               <a
                 href="#services"
-                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#FF8F8F]"
+                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
               >
                 {t("nav.services")}
               </a>
@@ -45,7 +51,7 @@ function HeaderSection({
             <li>
               <a
                 href="#testimonials"
-                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#FF8F8F]"
+                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
               >
                 {t("nav.testimonials")}
               </a>
@@ -53,7 +59,7 @@ function HeaderSection({
             <li>
               <a
                 href="#about"
-                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#FF8F8F]"
+                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
               >
                 {t("nav.about")}
               </a>
@@ -61,7 +67,7 @@ function HeaderSection({
             <li>
               <a
                 href="#location"
-                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#FF8F8F]"
+                className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
               >
                 {t("nav.location")}
               </a>
@@ -71,7 +77,7 @@ function HeaderSection({
         <div className="flex items-center gap-2">
           <LanguageSelector />
           <Button
-            className="hidden bg-[#FF8F8F] text-[#0A0A0A] hover:bg-[#eb8686] md:block"
+            className="hidden md:block"
             onClick={() => {
               const bookingForm = document.getElementById("booking-form");
               if (bookingForm) {

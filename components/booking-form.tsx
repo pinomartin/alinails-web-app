@@ -265,11 +265,7 @@ export default function BookingForm() {
         </div>
       </div>
 
-      <Button
-        type="submit"
-        className="w-full bg-[#FF8F8F] text-[#0A0A0A] hover:bg-[#EB8686]"
-        disabled={isSubmitting}
-      >
+      <Button type="submit" className="w-full" disabled={isSubmitting}>
         {isSubmitting ? t("form.submitting") : t("form.submit")}
       </Button>
     </form>

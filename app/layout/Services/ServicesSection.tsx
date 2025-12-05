@@ -9,22 +9,39 @@ import NAIL5 from "@/public/img/nails/04.jpg";
 import NAIL6 from "@/public/img/nails/05.jpg";
 import NAIL7 from "@/public/img/nails/06.jpg";
 import NAIL8 from "@/public/img/nails/07.jpg";
+import NAIL9 from "@/public/img/nails/09.jpg";
+import NAIL10 from "@/public/img/nails/10.jpg";
+import NAIL11 from "@/public/img/nails/11.jpg";
 import LABIOS1 from "@/public/img/labios/01.png";
 import LABIOS2 from "@/public/img/labios/02.png";
 import LABIOS3 from "@/public/img/labios/03.png";
+import LABIOS4 from "@/public/img/labios/04.png";
 import PESTANAS1 from "@/public/img/pestanas/01.png";
 import PESTANAS2 from "@/public/img/pestanas/02.png";
 import CEJAS1 from "@/public/img/cejas/01.png";
 import CEJAS2 from "@/public/img/cejas/02.png";
 import CEJAS3 from "@/public/img/cejas/03.png";
+import CEJAS4 from "@/public/img/cejas/04.png";
 
 function ServicesSection() {
   const { t } = useTranslation();
 
   const serviceImages = {
-    nails: [NAIL2, NAIL8, NAIL1, NAIL4, NAIL5, NAIL6, NAIL7, NAIL3],
-    microblading: [CEJAS1, CEJAS2, CEJAS3],
-    lips: [LABIOS3, LABIOS2, LABIOS1],
+    nails: [
+      NAIL9,
+      NAIL10,
+      NAIL11,
+      NAIL2,
+      NAIL8,
+      NAIL1,
+      NAIL4,
+      NAIL5,
+      NAIL6,
+      NAIL7,
+      NAIL3,
+    ],
+    microblading: [CEJAS1, CEJAS2, CEJAS3, CEJAS4],
+    lips: [LABIOS4, LABIOS3, LABIOS2, LABIOS1],
     lashes: [PESTANAS1, PESTANAS2],
   };
 
@@ -73,13 +90,13 @@ function ServicesSection() {
             <p className="mx-auto max-w-2xl text-gray-300">
               {t("services.subtitle")}
             </p>
-            <div className="mx-auto mt-4 h-1 w-20 bg-[#FF8F8F]"></div>
+            <div className="mx-auto mt-4 h-1 w-20 bg-[#B28405]"></div>
           </div>
           <div className="grid gap-12 md:grid-cols-2">
             {serviceBlocks.map((service) => (
               <div
                 key={service.key}
-                className="rounded-2xl border border-[#3E201E] bg-[#131313] p-8 shadow-lg"
+                className="rounded-2xl border border-primary bg-[#131313] p-8 shadow-lg"
               >
                 <div className="mb-3 flex items-center gap-3">
                   <h3 className="text-2xl font-semibold text-white">
@@ -92,10 +109,7 @@ function ServicesSection() {
                     <ImageCarousel images={service.images} />
                   </div>
                 )}
-                <Button
-                  className="mt-3 w-full bg-[#FF8F8F] text-[#0A0A0A] hover:bg-[#EB8686]"
-                  onClick={handleReserveClick}
-                >
+                <Button className="mt-3 w-full" onClick={handleReserveClick}>
                   {t("services.bookNow")}
                 </Button>
               </div>
