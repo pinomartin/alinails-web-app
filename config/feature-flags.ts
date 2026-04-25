@@ -6,5 +6,6 @@
  */
 
 export const FEATURE_FLAGS = {
-  CONTACT_FORM_ENABLED: true, // Enable this when the contact form is ready
+  CONTACT_FORM_ENABLED: true, 
+  WORK_WITH_US_MODAL_ENABLED: true,
 } as const;

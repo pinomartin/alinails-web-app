@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { useTranslation } from "@/hooks/use-translation";
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, Phone, PhoneCall } from "lucide-react";
 
 function LocationSection() {
   const { t } = useTranslation();
@@ -46,15 +46,28 @@ function LocationSection() {
                         {t("location.address")}
                       </span>
                     </div>
-                    <div className="flex items-center">
-                      <Phone className="mr-3 h-5 w-5 text-[#B28405]" />
-                      <a
-                        href="tel:+34655719145"
-                        className="text-gray-300 transition-colors hover:text-[#B28405]"
-                      >
-                        {t("location.phone")}
-                      </a>
-                    </div>
+                    <a
+                      href="tel:+34655719145"
+                      className="flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3 transition-colors hover:border-[#25D366]/40 hover:bg-[#25D366]/10"
+                    >
+                      <Phone className="h-5 w-5 shrink-0 text-[#25D366]" />
+                      <div>
+                        <p className="text-xs text-gray-400">WhatsApp</p>
+                        <p className="font-semibold text-white">{t("location.phone")}</p>
+                      </div>
+                    </a>
+                    <a
+                      href="tel:+34607429870"
+                      className="flex items-center gap-3 rounded-lg border border-[#B28405]/40 bg-[#B28405]/10 px-4 py-3 transition-colors hover:border-[#B28405]/70 hover:bg-[#B28405]/20"
+                    >
+                      <PhoneCall className="h-5 w-5 shrink-0 text-[#B28405]" />
+                      <div>
+                        <p className="text-xs text-gray-400">
+                          {t("location.callPhoneLabel")}
+                        </p>
+                        <p className="font-semibold text-white">{t("location.callPhone")}</p>
+                      </div>
+                    </a>
                     <div className="flex items-center">
                       <Mail className="mr-3 h-5 w-5 text-[#B28405]" />
                       <a

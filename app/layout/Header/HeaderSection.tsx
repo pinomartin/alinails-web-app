@@ -1,3 +1,4 @@
+import { FEATURE_FLAGS } from "@/config/feature-flags";
 import { SITE_NAME } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 import Image from "next/image";
@@ -7,8 +8,10 @@ import LanguageSelector from "@/components/language-selector";
 
 function HeaderSection({
   setMobileMenuOpen,
+  onWorkWithUsOpen,
 }: {
   setMobileMenuOpen: (open: boolean) => void;
+  onWorkWithUsOpen: () => void;
 }) {
   const { t } = useTranslation();
   return (
@@ -72,6 +75,16 @@ function HeaderSection({
                 {t("nav.location")}
               </a>
             </li>
+            {FEATURE_FLAGS.WORK_WITH_US_MODAL_ENABLED && (
+              <li>
+                <button
+                  onClick={onWorkWithUsOpen}
+                  className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
+                >
+                  {t("workWithUs.nav")}
+                </button>
+              </li>
+            )}
           </ul>
         </nav>
         <div className="flex items-center gap-2">

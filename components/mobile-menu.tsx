@@ -1,16 +1,18 @@
 "use client";
 
 import { useEffect } from "react";
-import { useTranslation } from "@/hooks/use-translation";
 import { X } from "lucide-react";
+import { FEATURE_FLAGS } from "@/config/feature-flags";
+import { useTranslation } from "@/hooks/use-translation";
 import { Button } from "@/components/ui/button";
 
 interface MobileMenuProps {
   isOpen: boolean;
   onClose: () => void;
+  onWorkWithUsOpen: () => void;
 }
 
-export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
+export default function MobileMenu({ isOpen, onClose, onWorkWithUsOpen }: MobileMenuProps) {
   const { t } = useTranslation();
 
   // Close menu when clicking outside or pressing escape
@@ -75,6 +77,19 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
               </a>
             </li>
           ))}
+          {FEATURE_FLAGS.WORK_WITH_US_MODAL_ENABLED && (
+            <li>
+              <button
+                className="block text-lg font-medium text-white-800 transition-colors hover:text-primary"
+                onClick={() => {
+                  onClose();
+                  onWorkWithUsOpen();
+                }}
+              >
+                {t("workWithUs.nav")}
+              </button>
+            </li>
+          )}
         </ul>
       </nav>
 
