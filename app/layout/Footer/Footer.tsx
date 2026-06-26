@@ -1,6 +1,6 @@
 import { SITE_NAME } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
-import LOGO from "@/public/newLogo.jpeg";
+import LOGO from "@/public/newLogo.jpg";
 import { Instagram } from "lucide-react";
 import Image from "next/image";
 

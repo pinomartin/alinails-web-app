@@ -25,6 +25,7 @@ import {
 import { format } from "date-fns";
 import { es } from "date-fns/locale";
 import { CalendarIcon, Clock } from "lucide-react";
+import { PHONE_NUMBER } from "@/constants";
 
 interface FormData {
   name: string;
@@ -123,25 +124,32 @@ export default function BookingForm() {
     // Format the date according to the locale
     const formattedDate = formData.date
       ? format(formData.date, "PPP", {
-        locale: language === "es" ? es : undefined,
-      })
+          locale: language === "es" ? es : undefined,
+        })
       : "";
 
     // Create WhatsApp message
     const message =
       language === "es"
-        ? `Hola, estoy interesada en tus servicios:\n\n*Nombre:* ${formData.name
-        }\n*Servicio:* ${services.find((s) => s.value === formData.service)?.label
-        }\n*Fecha:* ${formattedDate}\n*Hora:* ${formData.time}`
-        : `Hello, I'm interested in your services:\n\n*Name:* ${formData.name
-        }\n*Service:* ${services.find((s) => s.value === formData.service)?.label
-        }\n*Date:* ${formattedDate}\n*Time:* ${formData.time}`;
+        ? `Hola, estoy interesada en tus servicios:\n\n*Nombre:* ${
+            formData.name
+          }\n*Servicio:* ${
+            services.find((s) => s.value === formData.service)?.label
+          }\n*Fecha:* ${formattedDate}\n*Hora:* ${formData.time}`
+        : `Hello, I'm interested in your services:\n\n*Name:* ${
+            formData.name
+          }\n*Service:* ${
+            services.find((s) => s.value === formData.service)?.label
+          }\n*Date:* ${formattedDate}\n*Time:* ${formData.time}`;
 
     // Encode the message for WhatsApp
     const encodedMessage = encodeURIComponent(message);
 
     // Open WhatsApp with the pre-filled message
-    window.open(`https://wa.me/34655719145?text=${encodedMessage}`, "_blank");
+    window.open(
+      `https://wa.me/${PHONE_NUMBER}?text=${encodedMessage}`,
+      "_blank",
+    );
 
     setIsSubmitting(false);
     setFormData(initialFormData);
@@ -211,8 +219,9 @@ export default function BookingForm() {
               <PopoverTrigger asChild>
                 <Button
                   variant="outline"
-                  className={`w-full justify-start text-left font-normal ${errors.date ? "border-red-500" : ""
-                    }`}
+                  className={`w-full justify-start text-left font-normal ${
+                    errors.date ? "border-red-500" : ""
+                  }`}
                   disabled={isFormDisabled}
                 >
                   <CalendarIcon className="mr-2 h-4 w-4" />

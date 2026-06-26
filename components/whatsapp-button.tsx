@@ -1,11 +1,12 @@
+import { PHONE_NUMBER } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 
 function WhatsAppButton() {
   const { t } = useTranslation();
   return (
     <a
-      href={`https://wa.me/34655719145?text=${encodeURIComponent(
-        t("whatsapp.message")
+      href={`https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(
+        t("whatsapp.message"),
       )}`}
       className="fixed bottom-6 right-6 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-green-500 text-white shadow-lg transition-transform hover:scale-110"
       aria-label={t("whatsapp.contact")}

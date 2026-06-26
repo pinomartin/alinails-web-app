@@ -6,6 +6,7 @@ import {
   DialogHeader,
   DialogTitle,
 } from "@/components/ui/dialog";
+import { CALL_PHONE_NUMBER, DISPLAY_PHONE_NUMBER } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 import { Mail, Phone } from "lucide-react";
 
@@ -35,10 +36,6 @@ export default function WorkWithUsModal({
 }: WorkWithUsModalProps) {
   const { t } = useTranslation();
 
-  const whatsappNumber = "+34655719145";
-  const whatsappDisplay = "+34 655 71 91 45";
-  const callNumber = "+34607429870";
-  const callDisplay = "+34 607 42 98 70";
   const email = t("location.email");
 
   return (
@@ -74,21 +71,25 @@ export default function WorkWithUsModal({
             <div className="space-y-3">
               {/* WhatsApp */}
               <a
-                href={`https://wa.me/${whatsappNumber}`}
+                href={`https://wa.me/${CALL_PHONE_NUMBER}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3 transition-colors hover:border-[#25D366]/40 hover:bg-[#25D366]/10"
               >
                 <WhatsAppIcon className="h-5 w-5 shrink-0 text-[#25D366]" />
                 <div>
-                  <p className="text-xs text-gray-400">{t("workWithUs.whatsappLabel")}</p>
-                  <p className="font-semibold text-white">{whatsappDisplay}</p>
+                  <p className="text-xs text-gray-400">
+                    {t("workWithUs.whatsappLabel")}
+                  </p>
+                  <p className="font-semibold text-white">
+                    {DISPLAY_PHONE_NUMBER}
+                  </p>
                 </div>
               </a>
 
               {/* Solo llamadas */}
               <a
-                href={`tel:${callNumber}`}
+                href={`tel:${CALL_PHONE_NUMBER}`}
                 className="flex items-center gap-3 rounded-lg border border-[#B28405]/40 bg-[#B28405]/10 px-4 py-3 transition-colors hover:border-[#B28405]/70 hover:bg-[#B28405]/20"
               >
                 <Phone className="h-5 w-5 shrink-0 text-[#B28405]" />
@@ -96,7 +97,9 @@ export default function WorkWithUsModal({
                   <p className="text-xs text-gray-400">
                     {t("workWithUs.callLabel")}
                   </p>
-                  <p className="font-semibold text-white">{callDisplay}</p>
+                  <p className="font-semibold text-white">
+                    {DISPLAY_PHONE_NUMBER}
+                  </p>
                 </div>
               </a>
             </div>

@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { CALL_PHONE_NUMBER, DISPLAY_PHONE_NUMBER } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 import { Clock, Mail, MapPin, Phone, PhoneCall } from "lucide-react";
 
@@ -47,25 +48,15 @@ function LocationSection() {
                       </span>
                     </div>
                     <a
-                      href="tel:+34655719145"
+                      href={`tel:${CALL_PHONE_NUMBER}`}
                       className="flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3 transition-colors hover:border-[#25D366]/40 hover:bg-[#25D366]/10"
                     >
                       <Phone className="h-5 w-5 shrink-0 text-[#25D366]" />
                       <div>
                         <p className="text-xs text-gray-400">WhatsApp</p>
-                        <p className="font-semibold text-white">{t("location.phone")}</p>
-                      </div>
-                    </a>
-                    <a
-                      href="tel:+34607429870"
-                      className="flex items-center gap-3 rounded-lg border border-[#B28405]/40 bg-[#B28405]/10 px-4 py-3 transition-colors hover:border-[#B28405]/70 hover:bg-[#B28405]/20"
-                    >
-                      <PhoneCall className="h-5 w-5 shrink-0 text-[#B28405]" />
-                      <div>
-                        <p className="text-xs text-gray-400">
-                          {t("location.callPhoneLabel")}
+                        <p className="font-semibold text-white">
+                          {DISPLAY_PHONE_NUMBER}
                         </p>
-                        <p className="font-semibold text-white">{t("location.callPhone")}</p>
                       </div>
                     </a>
                     <div className="flex items-center">

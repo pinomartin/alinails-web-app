@@ -12,6 +12,7 @@ import NAIL8 from "@/public/img/nails/07.jpg";
 import NAIL9 from "@/public/img/nails/09.jpg";
 import NAIL10 from "@/public/img/nails/10.jpg";
 import NAIL11 from "@/public/img/nails/11.jpg";
+import NAIL12 from "@/public/img/nails/12.jpg";
 import LABIOS1 from "@/public/img/labios/01.png";
 import LABIOS2 from "@/public/img/labios/02.png";
 import LABIOS3 from "@/public/img/labios/03.png";
@@ -28,6 +29,7 @@ function ServicesSection() {
 
   const serviceImages = {
     nails: [
+      NAIL12,
       NAIL9,
       NAIL10,
       NAIL11,
@@ -92,24 +94,26 @@ function ServicesSection() {
             </p>
             <div className="mx-auto mt-4 h-1 w-20 bg-[#B28405]"></div>
           </div>
-          <div className="grid gap-12 md:grid-cols-2">
+          <div className="grid gap-12 md:grid-cols-2 md:items-stretch">
             {serviceBlocks.map((service) => (
               <div
                 key={service.key}
-                className="rounded-2xl border border-primary bg-[#131313] p-8 shadow-lg"
+                className="flex h-full flex-col rounded-2xl border border-primary bg-[#131313] p-8 shadow-lg"
               >
-                <div className="mb-3 flex items-center gap-3">
+                <div className="mb-3 flex min-h-[4rem] items-start gap-3">
                   <h3 className="text-2xl font-semibold text-white">
                     {service.title}
                   </h3>
                 </div>
-                <p className="mb-1 text-gray-300">{service.description}</p>
+                <p className="mb-2 min-h-[4.5rem] text-gray-300">
+                  {service.description}
+                </p>
                 {service.images?.length && (
                   <div className="rounded-xl">
                     <ImageCarousel images={service.images} />
                   </div>
                 )}
-                <Button className="mt-3 w-full" onClick={handleReserveClick}>
+                <Button className="mt-4 w-full" onClick={handleReserveClick}>
                   {t("services.bookNow")}
                 </Button>
               </div>

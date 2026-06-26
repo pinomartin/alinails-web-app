@@ -2,7 +2,7 @@ import { FEATURE_FLAGS } from "@/config/feature-flags";
 import { SITE_NAME } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 import Image from "next/image";
-import LOGO from "@/public/newLogo.jpeg";
+import LOGO from "@/public/newLogo.jpg";
 import { Button } from "@/components/ui/button";
 import LanguageSelector from "@/components/language-selector";
 
