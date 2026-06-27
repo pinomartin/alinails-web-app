@@ -1,8 +1,8 @@
+import { ContactPhoneButtons } from "@/components/contact-phone-buttons";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { CALL_PHONE_NUMBER, DISPLAY_PHONE_NUMBER } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
-import { Clock, Mail, MapPin, Phone, PhoneCall } from "lucide-react";
+import { Clock, Mail, MapPin } from "lucide-react";
 
 function LocationSection() {
   const { t } = useTranslation();
@@ -47,18 +47,11 @@ function LocationSection() {
                         {t("location.address")}
                       </span>
                     </div>
-                    <a
-                      href={`tel:${CALL_PHONE_NUMBER}`}
-                      className="flex items-center gap-3 rounded-lg border border-white/10 bg-white/5 px-4 py-3 transition-colors hover:border-[#25D366]/40 hover:bg-[#25D366]/10"
-                    >
-                      <Phone className="h-5 w-5 shrink-0 text-[#25D366]" />
-                      <div>
-                        <p className="text-xs text-gray-400">WhatsApp</p>
-                        <p className="font-semibold text-white">
-                          {DISPLAY_PHONE_NUMBER}
-                        </p>
-                      </div>
-                    </a>
+                    <ContactPhoneButtons
+                      whatsappLabel={t("workWithUs.whatsappLabel")}
+                      callLabel={t("location.callPhoneLabel")}
+                      centered
+                    />
                     <div className="flex items-center">
                       <Mail className="mr-3 h-5 w-5 text-[#B28405]" />
                       <a

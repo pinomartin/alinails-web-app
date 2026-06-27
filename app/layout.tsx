@@ -20,13 +20,13 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   title: SITE_NAME,
   description:
-    "Professional nail salon services in [your location]. Specializing in manicures, pedicures, nail art and more.",
+    "Professional nail salon services in Estepona [location]. Specializing in manicures, nail art and more.",
   keywords:
-    "nail salon, eyelash extensions, beauty salon, manicure, pedicure, gel nails, acrylic nails",
+    "nail salon, eyelash extensions, beauty salon, manicure, gel nails, acrylic nails, uñas, extension, pestañas",
   openGraph: {
     type: "website",
     locale: "es_ES",
-    url: "https://beautylashandnail.com",
+    url: "https://alinails.netlify.app",
     title: "AliNails&Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
