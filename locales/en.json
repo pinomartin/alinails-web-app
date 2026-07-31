@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Ali Nails | Premium Nail and Eyelash Services",
+    "title": "Ali Nails & Beauty | Premium Nail and Eyelash Services",
     "description": "Premium nail and eyelash extension services tailored to enhance your natural beauty",
     "keywords": "nail salon, eyelash extensions, beauty salon, manicure, pedicure, gel nails, acrylic nails"
   },
@@ -13,15 +13,22 @@
   },
   "hero": {
     "title": "Natural beauty, precise and designed for you",
-    "subtitle": "Specialists in manicure, micropigmentation, and eyebrow and lip care."
+    "subtitle": "Specialists in manicure, micropigmentation, and eyebrow and lip care.",
+    "titleLine1": "Natural beauty,",
+    "titleLine2": "precise and designed",
+    "highlight": "for you",
+    "descriptionLine1": "Enhance your beauty with manicures,",
+    "descriptionLine2": "brow and lip micropigmentation, brow lamination, and lash lifting.",
+    "imageAlt": "Close-up portrait of a woman with elegant makeup"
   },
   "about": {
-    "title": "About Me",
+    "title": "A Little About Me",
     "subtitle": "Passionate About Beauty",
-    "paragraph1": "Hello everyone! My name is Alicia, and the world of beauty has always been my passion.",
-    "paragraph2": "Over 20 years ago, I began this journey, and I can proudly say that I truly love my work. I specialize in manicures, makeup, eyelash extensions, lip and eyebrow micropigmentation, as well as brow lamination. I love staying in constant learning and updating myself with the latest techniques to provide high-quality service.",
-    "paragraph3": "For me, beauty is more than just an aesthetic detail—it’s a form of self-expression and self-care. I truly enjoy seeing how even the smallest changes can make someone feel more confident and happy. I am a kind and friendly person, and I always give my best to ensure that every visit is a special experience.",
-    "paragraph4": "I hope to see you soon to enhance your beauty and take care of yourself as you deserve!",
+    "paragraph1": "Hi, I'm Alicia, founder of Ali Nails & Beauty Studio.",
+    "paragraph2": "For over 20 years, I have been dedicated to the beauty industry with one clear goal: helping every person feel more confident and enhance their natural beauty.",
+    "paragraph3": "I specialize in manicures, permanent makeup, brow lamination, lash lifts, and eyelash extensions, always working with the latest techniques and paying close attention to every detail.",
+    "paragraph4": "Every treatment is tailored to each client, with a focus on achieving natural, elegant results that suit their individual features and needs.",
+    "paragraph5": "It will be my pleasure to welcome you to Ali Nails & Beauty Studio and help you achieve the look you desire.",
     "stats": {
       "experience": "Years Experience",
       "clients": "Happy Clients",
@@ -97,24 +104,24 @@
     "title": "Client Testimonials",
     "subtitle": "See what our clients have to say about their experience",
     "items": {
-      "sarah": {
-        "name": "Carmen C.",
-        "text": "I'm delighted with Alicia. I started going a few years ago and I find her super professional and meticulous. She also uses high-quality products. My nails look beautiful every time I visit. I highly recommend her.",
+      "irene": {
+        "name": "Irene P.",
+        "text": "I found Alicia by chance and decided to trust the great reviews she has, and I was absolutely right! I had a semi-permanent manicure done. I loved the result, she takes care of every tiny detail and on top of that she is lovely. It is truly a pleasure! I will definitely book with her again.",
         "profession": "Fashion Designer"
       },
-      "jessica": {
+      "alba": {
         "name": "Alba D.",
-        "text": "Excellent professional and service. Ali gave me an impeccable and personalized manicure, assessing my needs so that it would last as long as possible. I wanted to highlight how clean all the tools and the workspace were — something I’ve seen in very few places. On top of that, the treatment is unbeatable; Ali is a sweetheart. It was my first time, but definitely not the last. I’ll be coming back 100%.",
+        "text": "I have never had manicures, pedicures, gel nails with all kinds of designs, or lashes done better anywhere else. The owner is lovely and very professional, with many years of experience. It is a trustworthy, high-quality place where they have done all kinds of hand designs for me, whether raised gel designs, hand-painted drawings, or effects such as the baby boomer effect, among others. 100% recommended.",
         "profession": "Teacher"
       },
-      "emma": {
+      "greta": {
         "name": "Greta G.",
         "text": "Excellent!! The place is super clean and cozy, Ali is very professional, sweet, and detail-oriented. I was absolutely thrilled! Thank you so much.",
         "profession": "Midwife"
       },
-      "laura": {
-        "name": "Laura M.",
-        "text": "The eyebrow lamination Alicia did for me is incredible. My eyebrows have never looked so perfect and natural. I'll definitely be back for more treatments.",
+      "samira": {
+        "name": "Samira M.",
+        "text": "Excellent professional and service. Ali gave me an impeccable and personalized manicure, assessing my needs so that it would last as long as possible. I wanted to highlight how clean all the tools and the workspace were, something I have seen in very few places. On top of that, the treatment is unbeatable, Ali is a sweetheart. It was my first time, but definitely not the last. I will be coming back 100%.",
         "profession": "Graphic Designer"
       },
       "sofia": {
@@ -122,9 +129,9 @@
         "text": "Eyebrow micropigmentation completely changed my morning routine. Alicia is an artist, the result is super natural and long-lasting. 100% recommended.",
         "profession": "Psychologist"
       },
-      "ana": {
-        "name": "Ana P.",
-        "text": "Lip micropigmentation was an incredible experience. Alicia helped me choose the perfect color and the result exceeded my expectations. My lips look perfect.",
+      "carmen": {
+        "name": "Carmen C.",
+        "text": "I'm delighted with Alicia. I started going to her a few years ago and I find her incredibly professional and careful. She also uses high-quality products. My nails look beautiful every time I go. I highly recommend her.",
         "profession": "Lawyer"
       }
     }
@@ -188,4 +195,3 @@
     }
   }
 }
-

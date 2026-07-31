@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image, { StaticImageData } from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { useTranslation } from "@/hooks/use-translation";
 
@@ -9,7 +9,7 @@ interface TestimonialProps {
     name: string;
     text: string;
     rating: number;
-    image: string;
+    image: string | StaticImageData;
     key: string;
   };
 }
@@ -25,7 +25,7 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
             <Image
               src={testimonial.image || "/placeholder.svg"}
               alt={`${t(
-                `testimonials.items.${testimonial.key}.name`
+                `testimonials.items.${testimonial.key}.name`,
               )} - Happy client`}
               fill
               className="object-cover"

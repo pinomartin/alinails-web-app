@@ -13,16 +13,24 @@ import NAIL9 from "@/public/img/nails/09.jpg";
 import NAIL10 from "@/public/img/nails/10.jpg";
 import NAIL11 from "@/public/img/nails/11.jpg";
 import NAIL12 from "@/public/img/nails/12.jpg";
-import LABIOS1 from "@/public/img/labios/01.png";
-import LABIOS2 from "@/public/img/labios/02.png";
-import LABIOS3 from "@/public/img/labios/03.png";
-import LABIOS4 from "@/public/img/labios/04.png";
+import LABIOS1 from "@/public/img/labios/01.jpg";
+import LABIOS2 from "@/public/img/labios/02.jpg";
+import LABIOS3 from "@/public/img/labios/03.jpg";
+import LABIOS4 from "@/public/img/labios/04.jpg";
+import LABIOS5 from "@/public/img/labios/05.png";
+import LABIOS6 from "@/public/img/labios/06.png";
+import LABIOS7 from "@/public/img/labios/07.png";
+import LABIOS8 from "@/public/img/labios/08.png";
 import PESTANAS1 from "@/public/img/pestanas/01.png";
 import PESTANAS2 from "@/public/img/pestanas/02.png";
-import CEJAS1 from "@/public/img/cejas/01.png";
-import CEJAS2 from "@/public/img/cejas/02.png";
-import CEJAS3 from "@/public/img/cejas/03.png";
-import CEJAS4 from "@/public/img/cejas/04.png";
+import CEJAS1 from "@/public/img/cejas/00.jpg";
+import CEJAS2 from "@/public/img/cejas/01.jpg";
+import CEJAS3 from "@/public/img/cejas/02.jpg";
+import CEJAS4 from "@/public/img/cejas/03.jpg";
+import CEJAS5 from "@/public/img/cejas/04.png";
+import CEJAS6 from "@/public/img/cejas/05.png";
+import CEJAS7 from "@/public/img/cejas/06.png";
+import CEJAS8 from "@/public/img/cejas/07.png";
 
 function ServicesSection() {
   const { t } = useTranslation();
@@ -42,8 +50,26 @@ function ServicesSection() {
       NAIL7,
       NAIL3,
     ],
-    microblading: [CEJAS1, CEJAS2, CEJAS3, CEJAS4],
-    lips: [LABIOS4, LABIOS3, LABIOS2, LABIOS1],
+    microblading: [
+      CEJAS1,
+      CEJAS2,
+      CEJAS3,
+      CEJAS4,
+      CEJAS5,
+      CEJAS6,
+      CEJAS7,
+      CEJAS8,
+    ],
+    lips: [
+      LABIOS1,
+      LABIOS2,
+      LABIOS3,
+      LABIOS4,
+      LABIOS5,
+      LABIOS6,
+      LABIOS7,
+      LABIOS8,
+    ],
     lashes: [PESTANAS1, PESTANAS2],
   };
 

@@ -2,6 +2,11 @@ import { useState } from "react";
 import TestimonialCard from "@/components/testimonial-card";
 import { Button } from "@/components/ui/button";
 import { useTranslation } from "@/hooks/use-translation";
+import SOFIA_IMG from "@/public/img/reviews/sofia.png";
+import ALBA_IMG from "@/public/img/reviews/alba.png";
+import CARMEN_IMG from "@/public/img/reviews/carmen.png";
+import IRENE_IMG from "@/public/img/reviews/irene.png";
+import SAMIRA_IMG from "@/public/img/reviews/samira.png";
 
 function TestimonialsSection() {
   const { t } = useTranslation();
@@ -9,13 +14,37 @@ function TestimonialsSection() {
 
   const testimonials = [
     {
-      key: "laura",
-      name: t("testimonials.items.laura.name"),
-      text: t("testimonials.items.laura.text"),
-      profession: t("testimonials.items.laura.profession"),
+      key: "irene",
+      name: t("testimonials.items.irene.name"),
+      text: t("testimonials.items.irene.text"),
+      profession: t("testimonials.items.irene.profession"),
+      rating: 5,
+      image: IRENE_IMG,
+    },
+    {
+      key: "alba",
+      name: t("testimonials.items.alba.name"),
+      text: t("testimonials.items.alba.text"),
+      profession: t("testimonials.items.alba.profession"),
+      rating: 5,
+      image: ALBA_IMG,
+    },
+    {
+      key: "samira",
+      name: t("testimonials.items.samira.name"),
+      text: t("testimonials.items.samira.text"),
+      profession: t("testimonials.items.samira.profession"),
+      rating: 5,
+      image: SAMIRA_IMG,
+    },
+    {
+      key: "greta",
+      name: t("testimonials.items.greta.name"),
+      text: t("testimonials.items.greta.text"),
+      profession: t("testimonials.items.greta.profession"),
       rating: 5,
       image:
-        "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+        "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
     },
     {
       key: "sofia",
@@ -23,44 +52,15 @@ function TestimonialsSection() {
       text: t("testimonials.items.sofia.text"),
       profession: t("testimonials.items.sofia.profession"),
       rating: 5,
-      image:
-        "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+      image: SOFIA_IMG,
     },
     {
-      key: "ana",
-      name: t("testimonials.items.ana.name"),
-      text: t("testimonials.items.ana.text"),
-      profession: t("testimonials.items.ana.profession"),
+      key: "carmen",
+      name: t("testimonials.items.carmen.name"),
+      text: t("testimonials.items.carmen.text"),
+      profession: t("testimonials.items.carmen.profession"),
       rating: 5,
-      image:
-        "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
-    },
-    {
-      key: "sarah",
-      name: t("testimonials.items.sarah.name"),
-      text: t("testimonials.items.sarah.text"),
-      profession: t("testimonials.items.sarah.profession"),
-      rating: 5,
-      image:
-        "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
-    },
-    {
-      key: "jessica",
-      name: t("testimonials.items.jessica.name"),
-      text: t("testimonials.items.jessica.text"),
-      profession: t("testimonials.items.jessica.profession"),
-      rating: 5,
-      image:
-        "https://images.pexels.com/photos/7051/fashion-woman-girl-forest.jpg",
-    },
-    {
-      key: "emma",
-      name: t("testimonials.items.emma.name"),
-      text: t("testimonials.items.emma.text"),
-      profession: t("testimonials.items.emma.profession"),
-      rating: 5,
-      image:
-        "https://plus.unsplash.com/premium_photo-1668485966810-bcaa10f47781?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjV8fGdpcmwlMjBwcm9maWxlfGVufDB8fDB8fHww",
+      image: CARMEN_IMG,
     },
   ];
 
@@ -68,7 +68,7 @@ function TestimonialsSection() {
   const totalPages = Math.ceil(testimonials.length / testimonialsPerPage);
   const currentTestimonials = testimonials.slice(
     currentPage * testimonialsPerPage,
-    (currentPage + 1) * testimonialsPerPage
+    (currentPage + 1) * testimonialsPerPage,
   );
 
   const nextPage = () => {

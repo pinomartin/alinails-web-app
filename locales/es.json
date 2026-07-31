@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Ali Nails | Servicios Premium de Uñas y Extensiones de Pestañas",
+    "title": "Ali Nails & Beauty | Servicios Premium de Uñas y Extensiones de Pestañas",
     "description": "Servicios premium de uñas y extensiones de pestañas diseñados para realzar tu belleza natural",
     "keywords": "salón de uñas, extensiones de pestañas, salón de belleza, manicura, pedicura, uñas de gel, uñas acrílicas"
   },
@@ -13,15 +13,22 @@
   },
   "hero": {
     "title": "Belleza natural, precisa y diseñada para ti",
-    "subtitle": "Especialistas en manicura, micropigmentación, cuidado de cejas, pestañas y labios."
+    "subtitle": "Especialistas en manicura, micropigmentación, cuidado de cejas, pestañas y labios.",
+    "titleLine1": "Belleza natural,",
+    "titleLine2": "precisa y diseñada",
+    "highlight": "para ti",
+    "descriptionLine1": "Realza tu belleza con manicura,",
+    "descriptionLine2": "micropigmentación de cejas y labios, laminado de cejas y lifting de pestañas.",
+    "imageAlt": "Primer plano de un rostro femenino con maquillaje elegante"
   },
   "about": {
     "title": "Un poco sobre mi",
     "subtitle": "Apasionada Por La Belleza",
-    "paragraph1": "Hola a tod@s, mi nombre es Alicia y el mundo de la estética siempre ha sido mi pasión.",
-    "paragraph2": "Hace más de 20 años inicié este camino, y con orgullo puedo decir que amo mi trabajo. Me especializo en manicura, maquillaje, extensiones de pestañas, micropigmentación de labios y cejas, así como en laminado de cejas. Me encanta mantenerme en constante aprendizaje y renovarme con las últimas técnicas para brindar un servicio de calidad.",
-    "paragraph3": "Para mí, la belleza es más que un simple detalle, es una forma de expresión y cuidado personal. Disfruto ver cómo cada persona se siente más segura y feliz con cada pequeño cambio. Soy una persona amable y cercana, y siempre doy lo mejor de mí para que cada visita sea una experiencia especial.",
-    "paragraph4": "¡Espero verte pronto para realzar tu belleza y mimarte como te mereces! ",
+    "paragraph1": "Hola, soy Alicia, fundadora de Ali Nails & Beauty Studio.",
+    "paragraph2": "Desde hace más de 20 años me dedico al mundo de la belleza con un objetivo muy claro: ayudar a cada persona a sentirse más segura y resaltar su belleza natural.",
+    "paragraph3": "Estoy especializada en manicura, micropigmentación, laminado de cejas, lifting y extensiones de pestañas, trabajando siempre con técnicas actualizadas y cuidando cada detalle.",
+    "paragraph4": "Cada tratamiento lo realizo de forma personalizada, buscando resultados naturales, elegantes y adaptados a cada cliente.",
+    "paragraph5": "Será un placer darte la bienvenida a Ali Nails & Beauty Studio y ayudarte a conseguir el resultado que deseas.",
     "stats": {
       "experience": "Años de Experiencia",
       "clients": "Clientes Satisfechos",
@@ -97,24 +104,24 @@
     "title": "Testimonios de Clientes",
     "subtitle": "Mira lo que nuestros clientes dicen sobre su experiencia",
     "items": {
-      "sarah": {
-        "name": "Carmen C.",
-        "text": "Estoy encantada con Alicia . Empecé a ir hace unos años y me parece super profesional y cuidadosa, además usa productos de calidad Me deja las uñas preciosas cada vez que voy. La recomiendo.",
+      "irene": {
+        "name": "Irene P.",
+        "text": "Encontré a Alicia de casualidad y me dejé llevar por las buenas reseñas que tiene, y no fallé!!! Me hice la manicura semipermanente. Me ha encantado el resultado, cuida todo al mas minimo detalle y encima ella es un encanto♥️ asi da gusto!! Voy a repetir 100% con ella.",
         "profession": "Diseñadora de Moda"
       },
-      "jessica": {
+      "alba": {
         "name": "Alba D.",
-        "text": "Excelente profesional y servicio. Ali me hizo una manicura impecable y personalizada, evaluando mis necesidades para que sea lo más duradera posible. Quería resaltar la limpieza de todo el material y del gabinete, como en pocos sitios he visto. Además, el trato es inmejorable, Ali un sol. Ha sido mi primera vez y no la única, repetiré 100%.",
+        "text": "No me han hecho la manicura, pedicura, uñas de gel con todo tipo de diseños y las pestañas mejor en ningún sitio. La dueña es encantadora y muy profesional, con muchos años de experiencia. Sitio de confianza y de mucha calidad en el que me han hecho todo tipo de diseños en las manos ya sea en relieve con gel, dibujos a mano o efectos como el efecto baby boomer entre otros. 100% recomendable :)",
         "profession": "Profesora"
       },
-      "emma": {
+      "greta": {
         "name": "Greta G.",
         "text": "Excelente!! El lugar super limpio y cálido, Ali muy profesional, amorosa y detallista, quedé encantada! Muchas gracias.",
         "profession": "Matrona"
       },
-      "laura": {
-        "name": "Laura M.",
-        "text": "El laminado de cejas que me hizo Alicia es increíble. Mis cejas nunca habían lucido tan perfectas y naturales. Definitivamente volveré por más tratamientos.",
+      "samira": {
+        "name": "Samira M.",
+        "text": "Excelente profesional y servicio. Ali me hizo una manicura impecable y personalizada, evaluando mis necesidades para que sea lo más duradera posible. Quería resaltar la limpieza de todo el material y del gabinete, como en pocos sitios he visto. Además, el trato es inmejorable, Ali un sol. Ha sido mi primera vez y no la única, repetiré 100%.",
         "profession": "Diseñadora Gráfica"
       },
       "sofia": {
@@ -122,9 +129,9 @@
         "text": "La micropigmentación de cejas cambió completamente mi rutina matutina. Alicia es una artista, el resultado es súper natural y duradero. 100% recomendada.",
         "profession": "Psicóloga"
       },
-      "ana": {
-        "name": "Ana P.",
-        "text": "La micropigmentación de labios fue una experiencia increíble. Alicia me ayudó a elegir el color perfecto y el resultado superó mis expectativas. Mis labios lucen perfectos.",
+      "carmen": {
+        "name": "Carmen C.",
+        "text": "Estoy encantada con Alicia . Empecé a ir hace unos años y me parece super profesional y cuidadosa, además usa productos de calidad Me deja las uñas preciosas cada vez que voy. La recomiendo.",
         "profession": "Abogada"
       }
     }
@@ -188,4 +195,3 @@
     }
   }
 }
-
