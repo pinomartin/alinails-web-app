@@ -21,10 +21,10 @@ function HeroSection() {
 
       <div className="container relative z-10 mx-auto flex w-full justify-center px-4 py-16 text-center">
         <div className="max-w-[42rem] rounded-[2rem] border border-white/10 bg-black/25 px-6 py-8 shadow-[0_24px_80px_rgba(0,0,0,0.45)] backdrop-blur-[2px] [text-shadow:0_4px_24px_rgba(0,0,0,0.75)] sm:px-8 md:px-10 md:py-10">
-          <h1 className="serif-heading text-5xl leading-[0.95] text-white sm:text-6xl md:text-7xl">
+          <h1 className="text-3xl leading-[0.95] text-white sm:text-4xl md:text-5xl">
             <span className="block">{t("hero.titleLine1")}</span>
             <span className="block">{t("hero.titleLine2")}</span>
-            <span className="mt-3 block text-4xl font-medium italic text-[#D4A547] sm:text-5xl md:text-6xl">
+            <span className="mt-3 block text-3xl font-medium italic text-[#D4A547] sm:text-4xl md:text-5xl">
               {t("hero.highlight")}
             </span>
           </h1>
@@ -36,8 +36,8 @@ function HeroSection() {
           </div>
 
           <div className="mx-auto mt-8 max-w-2xl space-y-2 text-xl font-light leading-relaxed text-white sm:text-2xl">
-            <p>{t("hero.descriptionLine1")}</p>
-            <p className="text-[#D4A547]">{t("hero.descriptionLine2")}</p>
+            <span className="block">{t("hero.descriptionLine1")}</span>
+            <span className="text-[#D4A547]">{t("hero.descriptionLine2")}</span>
           </div>
         </div>
       </div>

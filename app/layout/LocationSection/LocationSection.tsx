@@ -64,7 +64,7 @@ function LocationSection() {
                     <div className="flex items-center">
                       <Clock className="mr-3 h-5 w-5 text-[#B28405]" />
                       <div className="text-gray-300">
-                        <p>{t("location.hours.weekdays")}</p>
+                        <span>{t("location.hours.weekdays")}</span>
                       </div>
                     </div>
                   </div>

@@ -134,6 +134,10 @@
         "text": "Estoy encantada con Alicia . Empecé a ir hace unos años y me parece super profesional y cuidadosa, además usa productos de calidad Me deja las uñas preciosas cada vez que voy. La recomiendo.",
         "profession": "Abogada"
       }
+    },
+    "gallery":{
+      "next": "Siguiente",
+      "previous": "Anterior"
     }
   },
   "location": {
@@ -164,7 +168,7 @@
     "paragraph4": "Si quieres formar parte de nuestro equipo, puedes enviarnos tu currículum a:",
     "contactIntro": "También puedes contactarnos a través de:",
     "whatsappLabel": "WhatsApp",
-    "callLabel": "Solo llamadas"
+    "callLabel": "Llamar"
   },
   "language": {
     "en": "Inglés",

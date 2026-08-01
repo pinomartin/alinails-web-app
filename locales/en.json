@@ -83,21 +83,21 @@
         "description": "Gentle removal of gel polish or acrylic without damaging the natural nail.",
         "price": "From 5€"
       },
-       "laminadoCejas": {
-         "title": "Eyebrow Lamination",
-         "description": "Define and enhance your gaze naturally: shaping, lifting and fixing the eyebrow for a uniform and luminous effect.",
-         "price": "€50"
-       },
-       "micropigmentacionCejas": {
-         "title": "Eyebrow Micropigmentation",
-         "description": "Semi-permanent procedure that adds volume and shape to your eyebrows with a precise and lasting result adapted to your facial style.",
-         "price": "€299"
-       },
-       "micropigmentacionLabios": {
-         "title": "Lip Micropigmentation",
-         "description": "Adds color, contour and harmony to your lips with idealized tone and shape, achieving a defined and long-lasting finish.",
-         "price": "€299"
-       }
+      "laminadoCejas": {
+        "title": "Eyebrow Lamination",
+        "description": "Define and enhance your gaze naturally: shaping, lifting and fixing the eyebrow for a uniform and luminous effect.",
+        "price": "€50"
+      },
+      "micropigmentacionCejas": {
+        "title": "Eyebrow Micropigmentation",
+        "description": "Semi-permanent procedure that adds volume and shape to your eyebrows with a precise and lasting result adapted to your facial style.",
+        "price": "€299"
+      },
+      "micropigmentacionLabios": {
+        "title": "Lip Micropigmentation",
+        "description": "Adds color, contour and harmony to your lips with idealized tone and shape, achieving a defined and long-lasting finish.",
+        "price": "€299"
+      }
     }
   },
   "testimonials": {
@@ -134,6 +134,10 @@
         "text": "I'm delighted with Alicia. I started going to her a few years ago and I find her incredibly professional and careful. She also uses high-quality products. My nails look beautiful every time I go. I highly recommend her.",
         "profession": "Lawyer"
       }
+    },
+    "gallery": {
+      "next": "Siguiente",
+      "previous": "Anterior"
     }
   },
   "location": {
@@ -164,7 +168,7 @@
     "paragraph4": "If you want to be part of our team, you can send us your CV to:",
     "contactIntro": "You can also contact us through:",
     "whatsappLabel": "WhatsApp",
-    "callLabel": "Calls only"
+    "callLabel": "Call"
   },
   "language": {
     "en": "English",

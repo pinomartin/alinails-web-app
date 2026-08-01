@@ -52,8 +52,8 @@ function ServicesSection() {
     ],
     microblading: [
       CEJAS1,
-      CEJAS2,
       CEJAS3,
+      CEJAS2,
       CEJAS4,
       CEJAS5,
       CEJAS6,
@@ -61,8 +61,8 @@ function ServicesSection() {
       CEJAS8,
     ],
     lips: [
-      LABIOS1,
       LABIOS2,
+      LABIOS1,
       LABIOS3,
       LABIOS4,
       LABIOS5,

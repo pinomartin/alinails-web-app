@@ -63,7 +63,7 @@ export default function ImageCarousel({ images }: ImageCarouselProps) {
         size="icon"
         className="absolute left-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#B28405] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
         onClick={goToPrevious}
-        aria-label={t("gallery.previous")}
+        aria-label={t("testimonials.gallery.previous")}
       >
         <ChevronLeft className="h-6 w-6" />
       </Button>
@@ -73,7 +73,7 @@ export default function ImageCarousel({ images }: ImageCarouselProps) {
         size="icon"
         className="absolute right-3 top-1/2 h-9 w-9 -translate-y-1/2 transform rounded-full border border-[#B28405] bg-[#0A0A0A]/70 text-white backdrop-blur-sm hover:bg-[#3E201E]/60"
         onClick={goToNext}
-        aria-label={t("gallery.next")}
+        aria-label={t("testimonials.gallery.next")}
       >
         <ChevronRight className="h-6 w-6" />
       </Button>

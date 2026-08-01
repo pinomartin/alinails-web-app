@@ -12,7 +12,11 @@ interface MobileMenuProps {
   onWorkWithUsOpen: () => void;
 }
 
-export default function MobileMenu({ isOpen, onClose, onWorkWithUsOpen }: MobileMenuProps) {
+export default function MobileMenu({
+  isOpen,
+  onClose,
+  onWorkWithUsOpen,
+}: MobileMenuProps) {
   const { t } = useTranslation();
 
   // Close menu when clicking outside or pressing escape
@@ -79,15 +83,16 @@ export default function MobileMenu({ isOpen, onClose, onWorkWithUsOpen }: Mobile
           ))}
           {FEATURE_FLAGS.WORK_WITH_US_MODAL_ENABLED && (
             <li>
-              <button
+              <a
                 className="block text-lg font-medium text-white-800 transition-colors hover:text-primary"
                 onClick={() => {
                   onClose();
                   onWorkWithUsOpen();
                 }}
+                role="button"
               >
                 {t("workWithUs.nav")}
-              </button>
+              </a>
             </li>
           )}
         </ul>

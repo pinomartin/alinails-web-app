@@ -1,7 +1,7 @@
+import "./globals.css";
 import type React from "react";
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
-import "./globals.css";
+import { Inter, Lora, Playfair_Display } from "next/font/google";
 import { LanguageProvider } from "@/contexts/language-context";
 import { SITE_NAME } from "@/constants";
 
@@ -9,6 +9,12 @@ const inter = Inter({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-inter",
+});
+
+const lora = Lora({
+  subsets: ["latin"],
+  display: "swap",
+  variable: "--font-lora",
 });
 
 const playfair = Playfair_Display({
@@ -27,14 +33,14 @@ export const metadata: Metadata = {
     type: "website",
     locale: "es_ES",
     url: "https://alinails.netlify.app",
-    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
+    title: "AliNails & Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
-    siteName: "AliNails&Beauty",
+    siteName: "AliNails & Beauty",
   },
   twitter: {
     card: "summary_large_image",
-    title: "AliNails&Beauty | Premium Nail and Eyelash Services",
+    title: "AliNails & Beauty | Premium Nail and Eyelash Services",
     description:
       "Premium nail and eyelash extension services tailored to enhance your natural beauty",
   },
@@ -53,7 +59,28 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className={`${inter.variable} ${playfair.variable} antialiased`}>
+      <link rel="icon" href="/favicon.ico" sizes="any" />
+      <link
+        rel="apple-touch-icon"
+        href="/apple-touch-icon.png"
+        type="image/png"
+        sizes="180x180"
+      />
+      <link
+        rel="android-chrome-192x192"
+        href="/android-chrome-192x192.png"
+        type="image/png"
+        sizes="192x192"
+      />
+      <link
+        rel="android-chrome-512x512"
+        href="/android-chrome-512x512.png"
+        type="image/png"
+        sizes="512x512"
+      />
+      <body
+        className={`${inter.variable} ${playfair.variable} ${lora.variable} antialiased`}
+      >
         <LanguageProvider>{children}</LanguageProvider>
       </body>
     </html>

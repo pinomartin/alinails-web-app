@@ -36,9 +36,6 @@ export default function TestimonialCard({ testimonial }: TestimonialProps) {
             <h4 className="font-semibold text-white">
               {t(`testimonials.items.${testimonial.key}.name`)}
             </h4>
-            <p className="text-xs text-gray-400">
-              {t(`testimonials.items.${testimonial.key}.profession`)}
-            </p>
             <div className="flex text-[#B28405]">
               {[...Array(5)].map((_, i) => (
                 <svg

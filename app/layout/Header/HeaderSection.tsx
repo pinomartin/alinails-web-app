@@ -2,7 +2,7 @@ import { FEATURE_FLAGS } from "@/config/feature-flags";
 import { SITE_NAME } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
 import Image from "next/image";
-import LOGO from "@/public/newLogo.jpg";
+import LOGO from "@/public/newLogo.png";
 import { Button } from "@/components/ui/button";
 import LanguageSelector from "@/components/language-selector";
 
@@ -38,7 +38,7 @@ function HeaderSection({
           </h1>
         </button>
         <nav
-          className="hidden md:block"
+          className="hidden min-[1000px]:block"
           role="navigation"
           aria-label="Main navigation"
         >
@@ -77,12 +77,13 @@ function HeaderSection({
             </li>
             {FEATURE_FLAGS.WORK_WITH_US_MODAL_ENABLED && (
               <li>
-                <button
+                <a
+                  role="button"
                   onClick={onWorkWithUsOpen}
                   className="text-sm font-medium text-gray-200 transition-colors hover:text-[#B28405]"
                 >
                   {t("workWithUs.nav")}
-                </button>
+                </a>
               </li>
             )}
           </ul>
@@ -90,7 +91,7 @@ function HeaderSection({
         <div className="flex items-center gap-2">
           <LanguageSelector />
           <Button
-            className="hidden md:block"
+            className="hidden min-[1000px]:block"
             onClick={() => {
               const bookingForm = document.getElementById("booking-form");
               if (bookingForm) {
@@ -103,7 +104,7 @@ function HeaderSection({
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="min-[1000px]:hidden"
             aria-label="Menu"
             onClick={() => setMobileMenuOpen(true)}
           >

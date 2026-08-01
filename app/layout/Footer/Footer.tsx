@@ -1,11 +1,15 @@
 import { SITE_NAME } from "@/constants";
 import { useTranslation } from "@/hooks/use-translation";
-import LOGO from "@/public/newLogo.jpg";
+import LOGO from "@/public/newLogo.png";
 import { Instagram } from "lucide-react";
 import Image from "next/image";
 
 function Footer() {
   const { t } = useTranslation();
+  const currentYear = new Intl.DateTimeFormat("en", {
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date());
 
   return (
     <footer className="bg-black py-12 text-white">
@@ -41,7 +45,7 @@ function Footer() {
           </div>
           <div className="mt-8 border-t border-gray-800 pt-8 text-center">
             <p className="text-sm text-gray-400">
-              © {new Date().getFullYear()} {SITE_NAME}. {t("footer.rights")}
+              © {currentYear} {SITE_NAME}. {t("footer.rights")}
             </p>
             <p className="text-sm text-gray-400 mt-2">
               <a target="_blank" href="https://app.clickfix.work">
